@@ -1,10 +1,10 @@
 // Home page.
 import { loadProjects } from './projects.js?v=347cdf8115';
 import { projectCard, bindFilters } from './grid.js?v=ecbe081f9b';
-import { initProjectView } from './project-view.js?v=3823831501';
+import { initProjectView } from './project-view.js?v=0321ab36ad';
 import { initNav } from './nav.js?v=b1556581c0';
 import { initSketches } from './sketches.js?v=eaee220d31';
-import { initMotion, observeBuild } from './motion.js?v=f74a64d366';
+import { initMotion, observeBuild } from './motion.js?v=87fe640329';
 
 const grid = document.querySelector('#project-grid');
 

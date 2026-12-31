@@ -247,12 +247,17 @@ function compose() {
 const hero = document.querySelector('.hero');
 let covered = false;
 const cssScroll = CSS.supports('animation-timeline: scroll()');
+const after = document.querySelector('.about');
 function heroProgress() {
   if (!hero) return;
   // --p drives the hero's exit only where CSS can't follow the scroll itself (see style.css)
   if (!cssScroll) {
     const p = reduced.matches ? 0 : Math.max(0, Math.min(1, scrollY / hero.offsetHeight));
     hero.style.setProperty('--p', p.toFixed(3));
+    if (after) {                                    // the shade that passes over the next section
+      const t = reduced.matches ? 0 : 1 - after.getBoundingClientRect().top / innerHeight;
+      after.style.setProperty('--veil', (.26 * Math.max(0, Math.min(1, t / .3, (1 - t) / .32))).toFixed(3));
+    }
   }
   const now = scrollY >= hero.offsetHeight - 2;
   if (now !== covered) { covered = now; dispatchEvent(new CustomEvent('hero:covered', { detail: covered })); }

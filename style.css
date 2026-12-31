@@ -108,7 +108,7 @@ img { max-width: 100%; }
    Pinned: it stays put while the work section slides up over it, so the page
    reads as layers. --p (0 → 1, set in motion.js) is how far it has been covered. */
 .hero { --p: 0; position: sticky; top: 0; z-index: 0; height: 100svh; min-height: 620px; overflow: hidden; }
-.hero::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: #0d0e08; opacity: calc(var(--p) * .62); }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: #0d0e08; opacity: min(.62, calc(var(--p) * 1.15)); }
 .hero .sweep-art, .hero .sweep-scrim { transform: translateY(calc(var(--p) * -30svh)); }   /* the room drifts up at a third of the scroll */
 .hero-copy {
   position: absolute; z-index: 2; left: var(--gutter); top: 50%; width: min(40%, 560px);
@@ -128,10 +128,14 @@ img { max-width: 100%; }
     .hero::after { animation-name: hero-dim; }
     .hero .sweep-art, .hero .sweep-scrim { animation-name: hero-room; }
     .hero-copy { animation-name: hero-copy; }
+    /* its own entry: from its top edge touching the bottom of the screen to reaching the top */
+    .about { view-timeline: --about block; }      /* named, because .about clips and would otherwise be the scroller view() finds */
+    .about::after { animation: about-veil linear both; animation-timeline: --about; animation-range: entry 0% entry 100%; }
     @media (max-width: 700px) { .hero-copy { animation-name: hero-copy-low; } }
   }
 }
-@keyframes hero-dim { from { opacity: 0; } to { opacity: .62; } }
+@keyframes hero-dim { from { opacity: 0; } 40% { opacity: .46; } to { opacity: .62; } }   /* most of it while the tiles float over the room */
+@keyframes about-veil { from, to { opacity: 0; } 30%, 68% { opacity: .26; } }
 @keyframes hero-room { to { transform: translateY(-30svh); } }
 @keyframes hero-copy { from { transform: translateY(-50%); } to { transform: translateY(calc(-50% - 115svh)); } }
 @keyframes hero-copy-low { from { transform: none; opacity: 1; } 62.5% { opacity: 0; } to { transform: translateY(-160svh); opacity: 0; } }
@@ -210,6 +214,9 @@ main > .work { z-index: 3; }                 /* its tiles linger over the sectio
    wall, so it falls on this stone (scripts/prepare_portrait.py). The leather band
    he stands behind carries the contact details and hides where the photo ends. */
 .about { overflow: hidden; color: var(--ink); background: #dfd2bc var(--tex-stone) 0 0 / 1024px; }
+/* A passing shade while the last project tiles float over the stone, so they read as
+   lifted off it. It is gone by the time they are. */
+.about::after { content: ""; position: absolute; inset: 0; z-index: 6; pointer-events: none; background: #14150d; opacity: var(--veil, 0); }
 .about-spread {
   --sketch-ink: rgba(160, 92, 48, .5);
   position: relative; isolation: isolate; min-height: min(74vw, 1180px);
