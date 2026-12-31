@@ -152,9 +152,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 
 /* ---- About + Contact ------------------------------------------------------- */
 /* On travertine: ink text, bronze accents, and the sketches drawn in cognac. */
-.about { --sketch-ink: rgba(168, 96, 48, .5); --rule-dark: rgba(34, 36, 26, .18); position: relative; overflow: hidden; padding: 130px 10% 130px; display: grid; grid-template-columns: 1.05fr .75fr; gap: 10%; align-items: center; isolation: isolate; }
+.about { --sketch-ink: rgba(168, 96, 48, .5); --rule-dark: rgba(34, 36, 26, .18); position: relative; overflow: hidden; padding: 130px 8% 0 10%; display: grid; grid-template-columns: 1.05fr .8fr; gap: 8%; align-items: end; isolation: isolate; }
 .sketch-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-.about-copy { position: relative; }
+.about-copy { position: relative; align-self: center; padding-bottom: 130px; }
 .about h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 3.8vw, 60px); margin: 0 0 34px; line-height: 1.12; }
 .about .eyebrow { color: var(--bronze); }
 .about-copy > p:not(.eyebrow) { max-width: 520px; font-size: 18px; line-height: 1.75; color: #3a3a2c; letter-spacing: .01em; font-weight: 400; }
@@ -170,9 +170,13 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .phone { display: block; margin-top: 12px; font-size: 17px; letter-spacing: .04em; color: rgba(250, 236, 216, .88); }
 .socials { display: flex; gap: 28px; font-size: 15px; letter-spacing: var(--sans-track); margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255, 230, 200, .22); color: rgba(250, 236, 216, .88); }
 .socials a:hover, .phone:hover { color: #fff8ee; }
-.portrait { margin: 0; justify-self: end; width: 100%; max-width: 440px; position: relative; }
-.portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 18%; border-radius: 2px; filter: saturate(.62) sepia(.12); box-shadow: 0 40px 70px -38px rgba(40, 30, 16, .55), 0 0 0 1px rgba(34, 36, 26, .08); background: var(--olive-800); }
-.portrait figcaption { position: static; margin-top: 16px; font-size: 16px; letter-spacing: .06em; color: #4e4030; }   /* mixed case: the title is "IDr." */
+/* The portrait is cut out of its studio backdrop, so he stands on the travertine
+   itself, anchored to the section's bottom edge, lit from the right like the original. */
+.portrait { margin: 0; justify-self: center; width: 100%; max-width: 470px; position: relative; display: flex; flex-direction: column; align-items: center; }
+.portrait img { display: block; width: 100%; height: auto; filter: drop-shadow(-22px 14px 26px rgba(70, 48, 24, .28)); }
+.portrait figcaption { position: relative; z-index: 1; text-align: center; margin-bottom: 28px; color: #4e4030; text-shadow: 0 0 6px #dccdb1, 0 0 14px #dccdb1, 0 0 22px #dccdb1; }   /* halo clears the sketch lines behind; mixed case: "IDr." */
+.portrait figcaption strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 24px; color: var(--ink); }
+.portrait figcaption span { display: block; margin-top: 6px; font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; color: #6b5236; }
 
 footer { padding: 30px 5%; display: flex; justify-content: space-between; gap: 30px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
 
@@ -196,7 +200,8 @@ dialog::backdrop { background: rgba(14, 15, 9, .82); -webkit-backdrop-filter: bl
   .project-grid { gap: 12px; }
   .project-index { padding: 18px 8%; }
   .project-index h2 { font-size: 30px; }
-  .about { padding: 100px 7%; gap: 7%; }
+  .about { padding: 100px 5% 0 7%; gap: 5%; }
+  .about-copy { padding-bottom: 100px; }
 }
 @media (max-width: 700px) {
   .float-nav { top: 14px; right: 50%; transform: translateX(50%); font-size: 14px; }
@@ -223,10 +228,11 @@ dialog::backdrop { background: rgba(14, 15, 9, .82); -webkit-backdrop-filter: bl
   .project-caption strong { font-size: 16px; }
   .project-caption span { font-size: 10px; }
   .more-projects { font-size: 24px; min-height: 0; aspect-ratio: 1 / 1.06; }
-  .about { padding: 80px 8% 90px; grid-template-columns: 1fr; gap: 56px; }
+  .about { padding: 80px 8% 0; grid-template-columns: 1fr; gap: 0; }
+  .about-copy { padding-bottom: 64px; }
   .about h2 { font-size: 40px; }
   .about-copy > p:not(.eyebrow) { font-size: 17px; }
-  .portrait { justify-self: center; max-width: 360px; }
+  .portrait { max-width: 330px; }
   .email { font-size: 26px; }
   .contact { padding: 30px 26px 28px; margin-top: 44px; }
   footer { flex-direction: column; gap: 8px; padding: 26px 8%; font-size: 11px; }
@@ -373,3 +379,20 @@ html.lb-open, html.lb-open body { overflow: hidden; }
   .lb-strip { padding: 10px 5% 16px; }
   .pv-hero-open { right: auto; left: 7%; bottom: auto; top: 18px; font-size: 13px; padding: 9px 16px; }
 }
+
+/* ---- Brass trim: the threshold profile between the projects and About floors ---- */
+.brass-trim {
+  position: relative; z-index: 2; height: 9px; overflow: hidden;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 240, 200, .08) 0 1px, transparent 1px 3px, rgba(60, 40, 10, .06) 3px 4px),
+    linear-gradient(180deg, #5c3f14 0%, #e6c47a 14%, #f6e0a4 27%, #c89a48 48%, #9a6c2a 68%, #d4aa5a 84%, #4a3210 100%);
+  box-shadow: 0 -1px 0 rgba(10, 8, 2, .45), 0 1px 0 rgba(255, 235, 190, .2), 0 8px 16px -8px rgba(30, 20, 5, .55);
+}
+.brass-trim::after {
+  content: ""; position: absolute; inset: 0; transform: translateX(-100%);
+  background: linear-gradient(100deg, transparent 0 42%, rgba(255, 250, 230, .8) 50%, transparent 58% 100%);
+}
+.brass-trim.is-lit::after { animation: brass-glint 2.6s cubic-bezier(.3, .1, .2, 1) .15s both; }
+@keyframes brass-glint { to { transform: translateX(100%); } }
+@media (max-width: 700px) { .brass-trim { height: 7px; } }
+@media (prefers-reduced-motion: reduce) { .brass-trim.is-lit::after { animation: none; } }

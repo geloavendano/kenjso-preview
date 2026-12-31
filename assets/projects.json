@@ -1,29 +1,119 @@
 {
- "portrait": "https://static.wixstatic.com/media/a54808_dd6e72fee02b49bc8fb5297e20f99c43~mv2.jpg/v1/crop/x_0,y_4,w_3183,h_4759/fill/w_960,h_1200,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/20171115_225251a.jpg",
  "projects": [
   {
-   "slug": "my-canvass",
-   "title": "My Canvass",
+   "slug": "37d-twin-oaks-loft",
+   "title": "37D Twin Oaks Loft",
    "category": "residential",
-   "size": 700,
+   "size": null,
    "tagline": null,
    "body": [
-    "Spanning 700 square meters across two levels, this five-bedroom, five-bathroom home stands as a living testament to perseverance, sacrifice, and love.",
-    "For as long as I can remember, my mother’s dream was simple yet profound — to build a home from the ground up. Growing up, she poured her energy into giving us the essentials: shelter, education, and nourishment. Through years of hard work, relentless saving, and smart investing — and countless days spent working overseas — she turned that lifelong dream into reality.",
-    "The concept for this home was inspired by her vision of “our own private hotel” — a space that feels luxurious yet grounded, elegant yet easy to maintain. The design embraces a “less is more” philosophy: clean lines, open spaces, and warm natural materials like wood, glass, laminates, and stone. Every surface was chosen not only for beauty but also for practicality, keeping comfort and longevity in mind as she gracefully ages into the home she built with her own hands and heart.",
-    "More than just a project, this home is deeply personal — a symbol of gratitude, resilience, and the kind of love that endures. It’s a work in progress that continues to evolve alongside my journey as a designer, and as a son."
+    "Photos and write-up to follow."
    ],
    "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg",
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": true,
+   "listed": true
+  },
+  {
+   "slug": "barkhaus-estancia",
+   "title": "Barkhaus Estancia",
+   "category": "commercial",
+   "size": null,
+   "tagline": "Pet grooming salon and retail.",
+   "body": [
+    "A reception wrapped in terrazzo over a fluted-wood base, arched display niches lit by globe pendants, and grooming stations set behind framed glass — the space drawn in this site’s opening sequence.",
+    "Images are renders from the design model."
+   ],
+   "press": [],
+   "placeholderCopy": true,
+   "cover": "./assets/hero/finished.webp",
    "images": [
-    "https://static.wixstatic.com/media/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_58ad8f3d27fa4d2cad3589a10bb19228~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_58ad8f3d27fa4d2cad3589a10bb19228~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2dadc475863944c88428fce764c4b487~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2dadc475863944c88428fce764c4b487~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2dd44d58b20b487f8d19990718eaba77~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2dd44d58b20b487f8d19990718eaba77~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_01518454ffbe4e0183635d53cb126694~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_01518454ffbe4e0183635d53cb126694~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_06556cbf73494384af174307dc5e8abe~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_06556cbf73494384af174307dc5e8abe~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_d31f23573384425ebec321bc39aab928~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d31f23573384425ebec321bc39aab928~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_5a1669b343de40caa792c8eefa69e6ab~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5a1669b343de40caa792c8eefa69e6ab~mv2.jpg"
+    "./assets/hero/finished.webp",
+    "./assets/projects/barkhaus/arches.webp",
+    "./assets/projects/barkhaus/grooming.webp",
+    "./assets/projects/barkhaus/shelving.webp",
+    "./assets/projects/barkhaus/wash-arch.webp"
+   ],
+   "featured": true,
+   "listed": true
+  },
+  {
+   "slug": "dimsum-dimsum",
+   "title": "Dimsum Dimsum",
+   "category": "commercial",
+   "size": 72,
+   "tagline": "A 72-sqm commercial space brought to life with style and spontaneity.",
+   "body": [
+    "Sometimes, the best projects come when you least expect them. This one was referred to me by a fellow judge from an event we both joined — proof that opportunities can truly come from anywhere.",
+    "The clients wanted to expand their dim sum business and elevate their store’s look, blending modern and industrial design with a touch of their brand identity as accent. The result? A bold yet balanced space that feels both polished and authentic — perfectly capturing their brand’s energy and flavor.",
+    "A spontaneous collaboration turned stylish success."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ecd574259d97418eb204b0ee27a4fe99~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ecd574259d97418eb204b0ee27a4fe99~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_030c915e4d174328b33ab29c69901f85~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_030c915e4d174328b33ab29c69901f85~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_3d54456dec644390af1e1872067c3e5c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3d54456dec644390af1e1872067c3e5c~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2257d5f05e504686808aae72f6167c91~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2257d5f05e504686808aae72f6167c91~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_7257aebe794945bab84cf117c11b16c4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_7257aebe794945bab84cf117c11b16c4~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_5dcb5ed5b8f844fda1d082b03df2453b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5dcb5ed5b8f844fda1d082b03df2453b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_e06449b794ae4a4a867ccb5189202a63~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e06449b794ae4a4a867ccb5189202a63~mv2.png"
+   ],
+   "featured": true,
+   "listed": true
+  },
+  {
+   "slug": "pastry-corner-express",
+   "title": "Pastry Corner Express",
+   "category": "commercial",
+   "size": 30,
+   "tagline": "A 30-sqm café designed for quick sips and seamless flow.",
+   "body": [
+    "Tucked inside B Hotel, Quezon City, this compact coffee spot serves as an extension of the hotel’s Pastry Corner, catering to guests and locals on the move. With its industrial charm and smart layout, the design maximizes every square meter — creating a space that feels warm, efficient, and effortlessly stylish.",
+    "A little nook that proves good design always fits, no matter the size."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png",
+    "https://static.wixstatic.com/media/a54808_0b404f5d06a14bff9df49afb0c9f424d~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0b404f5d06a14bff9df49afb0c9f424d~mv2.png",
+    "https://static.wixstatic.com/media/a54808_26d6e34d112542aeb438a60e7b5d71a1~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_26d6e34d112542aeb438a60e7b5d71a1~mv2.png",
+    "https://static.wixstatic.com/media/a54808_32c5045451294773a2882c27951c260c~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_32c5045451294773a2882c27951c260c~mv2.png",
+    "https://static.wixstatic.com/media/a54808_61776b82f5c04c999b408916745f9fe0~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_61776b82f5c04c999b408916745f9fe0~mv2.png",
+    "https://static.wixstatic.com/media/a54808_d2f52e812e9f45dc81c09556cfb43455~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d2f52e812e9f45dc81c09556cfb43455~mv2.png"
+   ],
+   "featured": true,
+   "listed": true
+  },
+  {
+   "slug": "office-conversion",
+   "title": "Office Conversion",
+   "category": "residential",
+   "size": 291,
+   "tagline": "A 291-sqm adaptive space reimagined for comfort and care.",
+   "body": [
+    "As families evolve, so do their priorities. Originally designed as an office, this space was thoughtfully converted into an elderly-friendly home for the client’s mother. Its ground-floor location made it the perfect candidate for transformation — combining accessibility, safety, and modern functionality.",
+    "A project that highlights how design adapts to life’s changing seasons."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_68dff77987a541339cc75d2f94b8a83d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_68dff77987a541339cc75d2f94b8a83d~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_f81812bafa4b4f42983c4315290a7985~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f81812bafa4b4f42983c4315290a7985~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_66949a0bc47546bbbcef8c8b96605d7b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_66949a0bc47546bbbcef8c8b96605d7b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ab2a1919c2d948399736eeb366f01986~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ab2a1919c2d948399736eeb366f01986~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_a579672191f34db8958ccaa7a7637672~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_a579672191f34db8958ccaa7a7637672~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_0f7b79391f1c4275a3d2e1858fc0acfd~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0f7b79391f1c4275a3d2e1858fc0acfd~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_411aa5ddf55b4592929d57fc7a2c9ef6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_411aa5ddf55b4592929d57fc7a2c9ef6~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_038399234cb94107903bf643d6accfb6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_038399234cb94107903bf643d6accfb6~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_dc43a2e1eb5f407fb93466a6c08a5bf7~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_dc43a2e1eb5f407fb93466a6c08a5bf7~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_658cf5959c2c412c9fe75f7f28a39af6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_658cf5959c2c412c9fe75f7f28a39af6~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_5785da3eb6ff4773b756d1e3ac6460a8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5785da3eb6ff4773b756d1e3ac6460a8~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2f310fbe33854f4091bc26c4855b70d1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2f310fbe33854f4091bc26c4855b70d1~mv2.jpg"
    ],
    "featured": true,
    "listed": true
@@ -66,24 +156,28 @@
    "listed": true
   },
   {
-   "slug": "pastry-corner-express",
-   "title": "Pastry Corner Express",
-   "category": "commercial",
-   "size": 30,
-   "tagline": "A 30-sqm café designed for quick sips and seamless flow.",
+   "slug": "my-canvass",
+   "title": "My Canvass",
+   "category": "residential",
+   "size": 700,
+   "tagline": null,
    "body": [
-    "Tucked inside B Hotel, Quezon City, this compact coffee spot serves as an extension of the hotel’s Pastry Corner, catering to guests and locals on the move. With its industrial charm and smart layout, the design maximizes every square meter — creating a space that feels warm, efficient, and effortlessly stylish.",
-    "A little nook that proves good design always fits, no matter the size."
+    "Spanning 700 square meters across two levels, this five-bedroom, five-bathroom home stands as a living testament to perseverance, sacrifice, and love.",
+    "For as long as I can remember, my mother’s dream was simple yet profound — to build a home from the ground up. Growing up, she poured her energy into giving us the essentials: shelter, education, and nourishment. Through years of hard work, relentless saving, and smart investing — and countless days spent working overseas — she turned that lifelong dream into reality.",
+    "The concept for this home was inspired by her vision of “our own private hotel” — a space that feels luxurious yet grounded, elegant yet easy to maintain. The design embraces a “less is more” philosophy: clean lines, open spaces, and warm natural materials like wood, glass, laminates, and stone. Every surface was chosen not only for beauty but also for practicality, keeping comfort and longevity in mind as she gracefully ages into the home she built with her own hands and heart.",
+    "More than just a project, this home is deeply personal — a symbol of gratitude, resilience, and the kind of love that endures. It’s a work in progress that continues to evolve alongside my journey as a designer, and as a son."
    ],
    "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png",
+   "cover": "https://static.wixstatic.com/media/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg",
    "images": [
-    "https://static.wixstatic.com/media/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_24d5a7f8e4124997ac202714cccea57b~mv2.png",
-    "https://static.wixstatic.com/media/a54808_0b404f5d06a14bff9df49afb0c9f424d~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0b404f5d06a14bff9df49afb0c9f424d~mv2.png",
-    "https://static.wixstatic.com/media/a54808_26d6e34d112542aeb438a60e7b5d71a1~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_26d6e34d112542aeb438a60e7b5d71a1~mv2.png",
-    "https://static.wixstatic.com/media/a54808_32c5045451294773a2882c27951c260c~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_32c5045451294773a2882c27951c260c~mv2.png",
-    "https://static.wixstatic.com/media/a54808_61776b82f5c04c999b408916745f9fe0~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_61776b82f5c04c999b408916745f9fe0~mv2.png",
-    "https://static.wixstatic.com/media/a54808_d2f52e812e9f45dc81c09556cfb43455~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d2f52e812e9f45dc81c09556cfb43455~mv2.png"
+    "https://static.wixstatic.com/media/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e6a2443922c149e68fe1fd1755d769de~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_58ad8f3d27fa4d2cad3589a10bb19228~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_58ad8f3d27fa4d2cad3589a10bb19228~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2dadc475863944c88428fce764c4b487~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2dadc475863944c88428fce764c4b487~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2dd44d58b20b487f8d19990718eaba77~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2dd44d58b20b487f8d19990718eaba77~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_01518454ffbe4e0183635d53cb126694~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_01518454ffbe4e0183635d53cb126694~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_06556cbf73494384af174307dc5e8abe~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_06556cbf73494384af174307dc5e8abe~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_d31f23573384425ebec321bc39aab928~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d31f23573384425ebec321bc39aab928~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_5a1669b343de40caa792c8eefa69e6ab~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5a1669b343de40caa792c8eefa69e6ab~mv2.jpg"
    ],
    "featured": true,
    "listed": true
@@ -121,184 +215,6 @@
     "https://static.wixstatic.com/media/a54808_10d13b43771f4e7294e51fec15051934~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_10d13b43771f4e7294e51fec15051934~mv2.jpg",
     "https://static.wixstatic.com/media/a54808_8b5969e645ef499ea2059a6d8e40a0dc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8b5969e645ef499ea2059a6d8e40a0dc~mv2.jpg",
     "https://static.wixstatic.com/media/a54808_e08a6abab53546489b23b9a4d5397214~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e08a6abab53546489b23b9a4d5397214~mv2.jpg"
-   ],
-   "featured": true,
-   "listed": true
-  },
-  {
-   "slug": "office-conversion",
-   "title": "Office Conversion",
-   "category": "residential",
-   "size": 291,
-   "tagline": "A 291-sqm adaptive space reimagined for comfort and care.",
-   "body": [
-    "As families evolve, so do their priorities. Originally designed as an office, this space was thoughtfully converted into an elderly-friendly home for the client’s mother. Its ground-floor location made it the perfect candidate for transformation — combining accessibility, safety, and modern functionality.",
-    "A project that highlights how design adapts to life’s changing seasons."
-   ],
-   "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2e66326542b34fd698bef6de4883ffd4~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_68dff77987a541339cc75d2f94b8a83d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_68dff77987a541339cc75d2f94b8a83d~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_f81812bafa4b4f42983c4315290a7985~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f81812bafa4b4f42983c4315290a7985~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_66949a0bc47546bbbcef8c8b96605d7b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_66949a0bc47546bbbcef8c8b96605d7b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ab2a1919c2d948399736eeb366f01986~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ab2a1919c2d948399736eeb366f01986~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_a579672191f34db8958ccaa7a7637672~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_a579672191f34db8958ccaa7a7637672~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_0f7b79391f1c4275a3d2e1858fc0acfd~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0f7b79391f1c4275a3d2e1858fc0acfd~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_411aa5ddf55b4592929d57fc7a2c9ef6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_411aa5ddf55b4592929d57fc7a2c9ef6~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_038399234cb94107903bf643d6accfb6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_038399234cb94107903bf643d6accfb6~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_dc43a2e1eb5f407fb93466a6c08a5bf7~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_dc43a2e1eb5f407fb93466a6c08a5bf7~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_658cf5959c2c412c9fe75f7f28a39af6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_658cf5959c2c412c9fe75f7f28a39af6~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_5785da3eb6ff4773b756d1e3ac6460a8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5785da3eb6ff4773b756d1e3ac6460a8~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2f310fbe33854f4091bc26c4855b70d1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2f310fbe33854f4091bc26c4855b70d1~mv2.jpg"
-   ],
-   "featured": true,
-   "listed": true
-  },
-  {
-   "slug": "bachelors-pad",
-   "title": "Bachelor’s Pad",
-   "category": "residential",
-   "size": 55,
-   "tagline": null,
-   "body": [
-    "Tucked in the heart of Mandaluyong’s CBD, this 55-sqm studio loft belongs to a young IT professional based in Singapore. The design direction? Masculine, worldly, and unapologetically raw.",
-    "Weathered finishes, vintage accents, and travel-sourced collectibles tell the story of a well-traveled soul. Cement walls, burnt brick, weathered wood, and black metal come together to create an industrial palette that feels both rugged and refined.",
-    "Personal touches elevate the space — from a world map mural done in collaboration with the owner’s uncle, to custom furniture handcrafted by the client himself using reclaimed pallets and old caster wheels. Each piece, a testament to craft, creativity, and character.",
-    "The result is a loft that celebrates contrasts — old and new, raw and refined, personal and timeless. A statement space that doesn’t just speak of design, but of stories well-lived."
-   ],
-   "press": [
-    "This loft type condo is the industrial home of your dreams",
-    "Top 10 best condos of 2017"
-   ],
-   "cover": "https://static.wixstatic.com/media/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_e9b5da2fbfdb4459a91dc445c817321d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e9b5da2fbfdb4459a91dc445c817321d~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ede51b03ae4a4bd59d931c4299b0e3a4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ede51b03ae4a4bd59d931c4299b0e3a4~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_4054ef975af84e9cae146586c2823fca~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4054ef975af84e9cae146586c2823fca~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_9532ec9ce064419d8c709d3725412db1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9532ec9ce064419d8c709d3725412db1~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_b961883456d54f738ef7e5a51a4f2e7d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b961883456d54f738ef7e5a51a4f2e7d~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_a44a8a3643624399a8d5846cecac394f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_a44a8a3643624399a8d5846cecac394f~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_de7f2ec4991a4f3aae1eab2b49df70b7~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_de7f2ec4991a4f3aae1eab2b49df70b7~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2ea5516615f341598295d4c8568f13f3~mv2.jpeg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2ea5516615f341598295d4c8568f13f3~mv2.jpeg",
-    "https://static.wixstatic.com/media/a54808_def2810ef7f04697af9aa2f78c66a534~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_def2810ef7f04697af9aa2f78c66a534~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_0319caf68f3941c0875a278f25f19b16~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0319caf68f3941c0875a278f25f19b16~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_669ee1f5a445414cb44a8e0522caa823~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_669ee1f5a445414cb44a8e0522caa823~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_838d8956c889431d9da95f93f3cd9a74~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_838d8956c889431d9da95f93f3cd9a74~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_aefcb2d6046c4ffcbf0db6a7463bac14~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_aefcb2d6046c4ffcbf0db6a7463bac14~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_8a8bd1f134c74bef8fc73e8d756bcb9c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8a8bd1f134c74bef8fc73e8d756bcb9c~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_c3771d3f288b4524a1e37a91765fe306~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c3771d3f288b4524a1e37a91765fe306~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_f755cc337ba2491fb4d691fa20ede92d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f755cc337ba2491fb4d691fa20ede92d~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_11f1149595c14b4a94a1b55ac4d70ade~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_11f1149595c14b4a94a1b55ac4d70ade~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_c6aa9bd3c3114374b0cefa2d2737e031~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c6aa9bd3c3114374b0cefa2d2737e031~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_4570737c8f7f4130aa3fb8297cbd13cc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4570737c8f7f4130aa3fb8297cbd13cc~mv2.jpg"
-   ],
-   "featured": true,
-   "listed": true
-  },
-  {
-   "slug": "model-house-styling",
-   "title": "Model House Styling",
-   "category": "residential",
-   "size": 200,
-   "tagline": null,
-   "body": [
-    "A 200-sqm collaboration project that beautifully blends modern, Mediterranean, and Filipino design sensibilities. While the initial concept wasn’t mine, I took the reins in curation, site decision-making, and final styling—turning vision into reality.",
-    "Set within one of the newest high-end villages along Daanghari Road, this model home posed a unique challenge: capturing the attention of the South’s luxury market while working within a tight budget and an even tighter timeline. From furniture sourcing to accessory styling, every element was meticulously selected and installed in just three weeks.",
-    "The result? A model house that resonated deeply with buyers—sold just two and a half weeks after completion for ₱56 million.",
-    "A true labor of passion and precision. Every late night, every design call, every styling detail paid off—proof that great design doesn’t always start from scratch; sometimes, it’s about elevating what’s already there and making it unforgettable."
-   ],
-   "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_daf8a2a2fc7c4237b4fbc3131bd21760~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_daf8a2a2fc7c4237b4fbc3131bd21760~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_4bca10fe7e2d4b0490f6b46b9376eb42~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4bca10fe7e2d4b0490f6b46b9376eb42~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_940638265aa2409ab5f4edfe0ccfa431~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_940638265aa2409ab5f4edfe0ccfa431~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_dd2f13f4a172423ea7a2a4bb6c503668~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_dd2f13f4a172423ea7a2a4bb6c503668~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_55f1e32ac1bb49a68ebeb7012fb7fb3d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_55f1e32ac1bb49a68ebeb7012fb7fb3d~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_3968c434b09647e18f7573a4a702f960~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3968c434b09647e18f7573a4a702f960~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_97d5cea87cc44428802131143dd3518a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_97d5cea87cc44428802131143dd3518a~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_927a5ee5baf347a19fa0a193c59ca78f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_927a5ee5baf347a19fa0a193c59ca78f~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_beea4579db574863883242159e78f548~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_beea4579db574863883242159e78f548~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_e345d314ff864127a93c646800cff041~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e345d314ff864127a93c646800cff041~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_8715bce354c04146836f300b91b97465~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8715bce354c04146836f300b91b97465~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_6c81dc1bdca84fb68b561bd71a5c6764~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6c81dc1bdca84fb68b561bd71a5c6764~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_80b10496855d429794576866af9b176f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_80b10496855d429794576866af9b176f~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_123f75fa4c7a41a993bdaaac8ac4d29e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_123f75fa4c7a41a993bdaaac8ac4d29e~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_0063ed1072bc453783819fde3148c22a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0063ed1072bc453783819fde3148c22a~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_3221dbd828c241dd939eee8af1222d6b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3221dbd828c241dd939eee8af1222d6b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_33f1d26b0fe446c9bc79a1088e3b2136~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_33f1d26b0fe446c9bc79a1088e3b2136~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_51addb01647944cba3b83e9287eccacc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_51addb01647944cba3b83e9287eccacc~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ff5755d547c0413eb72081603e01e1e8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ff5755d547c0413eb72081603e01e1e8~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_659e1ce52ac44f209a7e73fc053a429b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_659e1ce52ac44f209a7e73fc053a429b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_c2284a68537a4f96bb8c36735c92d113~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c2284a68537a4f96bb8c36735c92d113~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_47efce31029548a78d6c049bd50578aa~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_47efce31029548a78d6c049bd50578aa~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_72c785ffc23a429ca853d0b1ce4112a6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_72c785ffc23a429ca853d0b1ce4112a6~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_eb18ed83e5664dd880b8bfaf76bf82cb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_eb18ed83e5664dd880b8bfaf76bf82cb~mv2.jpg"
-   ],
-   "featured": true,
-   "listed": true
-  },
-  {
-   "slug": "dimsum-dimsum",
-   "title": "Dimsum Dimsum",
-   "category": "commercial",
-   "size": 72,
-   "tagline": "A 72-sqm commercial space brought to life with style and spontaneity.",
-   "body": [
-    "Sometimes, the best projects come when you least expect them. This one was referred to me by a fellow judge from an event we both joined — proof that opportunities can truly come from anywhere.",
-    "The clients wanted to expand their dim sum business and elevate their store’s look, blending modern and industrial design with a touch of their brand identity as accent. The result? A bold yet balanced space that feels both polished and authentic — perfectly capturing their brand’s energy and flavor.",
-    "A spontaneous collaboration turned stylish success."
-   ],
-   "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e0cd2cde09de45a5a056587bade35e45~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ecd574259d97418eb204b0ee27a4fe99~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ecd574259d97418eb204b0ee27a4fe99~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_030c915e4d174328b33ab29c69901f85~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_030c915e4d174328b33ab29c69901f85~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_3d54456dec644390af1e1872067c3e5c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3d54456dec644390af1e1872067c3e5c~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2257d5f05e504686808aae72f6167c91~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2257d5f05e504686808aae72f6167c91~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_7257aebe794945bab84cf117c11b16c4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_7257aebe794945bab84cf117c11b16c4~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_5dcb5ed5b8f844fda1d082b03df2453b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5dcb5ed5b8f844fda1d082b03df2453b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_e06449b794ae4a4a867ccb5189202a63~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e06449b794ae4a4a867ccb5189202a63~mv2.png"
-   ],
-   "featured": true,
-   "listed": true
-  },
-  {
-   "slug": "studio-mancave",
-   "title": "Studio Mancave",
-   "category": "residential",
-   "size": 26,
-   "tagline": "A 26-sqm studio unit transformed into a modern-day mancave.",
-   "body": [
-    "For many young professionals, success isn’t just measured in milestones — it’s reflected in the spaces they create for themselves. This project, nestled within The Viceroy McKinley in Bonifacio Global City, embodies that dream: a studio that merges work, life, and style in one compact yet powerful statement.",
-    "Designed amid the pandemic, the layout adapts to the client’s evolving lifestyle — a space where he can both live and conduct business with ease. The design blends modern, rustic, and industrial influences, creating a masculine yet refined atmosphere that feels both grounded and aspirational.",
-    "A true bachelor’s haven in the sky — where grit meets sophistication."
-   ],
-   "press": [
-    "RealLiving"
-   ],
-   "cover": "https://static.wixstatic.com/media/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ffb623d7d5d741b69422c0e02433244f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ffb623d7d5d741b69422c0e02433244f~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_83d1183aac2a4e1da1172ba1bf02306a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_83d1183aac2a4e1da1172ba1bf02306a~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_1b003d8151f1449e9ff2a133bc6ac159~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1b003d8151f1449e9ff2a133bc6ac159~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ade08b93df99433d840b2ed6920ea923~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ade08b93df99433d840b2ed6920ea923~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_57aff25c45774545b61cb64a2d308b07~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_57aff25c45774545b61cb64a2d308b07~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_2bd03c6872d84726beee66f531c536c1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2bd03c6872d84726beee66f531c536c1~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_6af3fc28c2d24d9aa70162a33c6b7e19~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6af3fc28c2d24d9aa70162a33c6b7e19~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_98ce07a8a3e74871aa8043664731dfff~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_98ce07a8a3e74871aa8043664731dfff~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_42623c1f96504e10b3c576462d89fde5~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_42623c1f96504e10b3c576462d89fde5~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_14d4303e25d64abe9d9d26cdd26fcc3f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_14d4303e25d64abe9d9d26cdd26fcc3f~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_f8a9da13fdd24e24a983f0830ebd530b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f8a9da13fdd24e24a983f0830ebd530b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_bc07713cbe4e484286ed33b926df88ea~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bc07713cbe4e484286ed33b926df88ea~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_5efb8785a9994d8da6ee914e0a7c13f5~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5efb8785a9994d8da6ee914e0a7c13f5~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_9d1aaeeb832b4484939bcfa1349c77fb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9d1aaeeb832b4484939bcfa1349c77fb~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_20a6792974da4af2b654f941dd4c784c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_20a6792974da4af2b654f941dd4c784c~mv2.jpg"
    ],
    "featured": true,
    "listed": true
@@ -345,75 +261,142 @@
    "listed": true
   },
   {
-   "slug": "barkhaus",
-   "title": "Barkhaus",
-   "category": "commercial",
-   "size": null,
-   "tagline": "Pet grooming salon and retail.",
+   "slug": "studio-mancave",
+   "title": "Studio Mancave",
+   "category": "residential",
+   "size": 26,
+   "tagline": "A 26-sqm studio unit transformed into a modern-day mancave.",
    "body": [
-    "A reception wrapped in terrazzo over a fluted-wood base, arched display niches lit by globe pendants, and grooming stations set behind framed glass — the space drawn in this site’s opening sequence.",
-    "Images are renders from the design model."
+    "For many young professionals, success isn’t just measured in milestones — it’s reflected in the spaces they create for themselves. This project, nestled within The Viceroy McKinley in Bonifacio Global City, embodies that dream: a studio that merges work, life, and style in one compact yet powerful statement.",
+    "Designed amid the pandemic, the layout adapts to the client’s evolving lifestyle — a space where he can both live and conduct business with ease. The design blends modern, rustic, and industrial influences, creating a masculine yet refined atmosphere that feels both grounded and aspirational.",
+    "A true bachelor’s haven in the sky — where grit meets sophistication."
    ],
-   "press": [],
-   "placeholderCopy": true,
-   "cover": "./assets/hero/finished.webp",
+   "press": [
+    "RealLiving"
+   ],
+   "cover": "https://static.wixstatic.com/media/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg",
    "images": [
-    "./assets/hero/finished.webp",
-    "./assets/projects/barkhaus/arches.webp",
-    "./assets/projects/barkhaus/grooming.webp",
-    "./assets/projects/barkhaus/shelving.webp",
-    "./assets/projects/barkhaus/wash-arch.webp"
+    "https://static.wixstatic.com/media/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b4aaac0c020a40eaad4d69281775c636~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ffb623d7d5d741b69422c0e02433244f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ffb623d7d5d741b69422c0e02433244f~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_83d1183aac2a4e1da1172ba1bf02306a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_83d1183aac2a4e1da1172ba1bf02306a~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_1b003d8151f1449e9ff2a133bc6ac159~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1b003d8151f1449e9ff2a133bc6ac159~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ade08b93df99433d840b2ed6920ea923~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ade08b93df99433d840b2ed6920ea923~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_57aff25c45774545b61cb64a2d308b07~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_57aff25c45774545b61cb64a2d308b07~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2bd03c6872d84726beee66f531c536c1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2bd03c6872d84726beee66f531c536c1~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_6af3fc28c2d24d9aa70162a33c6b7e19~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6af3fc28c2d24d9aa70162a33c6b7e19~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_98ce07a8a3e74871aa8043664731dfff~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_98ce07a8a3e74871aa8043664731dfff~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_42623c1f96504e10b3c576462d89fde5~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_42623c1f96504e10b3c576462d89fde5~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_14d4303e25d64abe9d9d26cdd26fcc3f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_14d4303e25d64abe9d9d26cdd26fcc3f~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_f8a9da13fdd24e24a983f0830ebd530b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f8a9da13fdd24e24a983f0830ebd530b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_bc07713cbe4e484286ed33b926df88ea~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bc07713cbe4e484286ed33b926df88ea~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_5efb8785a9994d8da6ee914e0a7c13f5~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5efb8785a9994d8da6ee914e0a7c13f5~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_9d1aaeeb832b4484939bcfa1349c77fb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9d1aaeeb832b4484939bcfa1349c77fb~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_20a6792974da4af2b654f941dd4c784c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_20a6792974da4af2b654f941dd4c784c~mv2.jpg"
    ],
-   "featured": false,
-   "listed": false
+   "featured": true,
+   "listed": true
   },
   {
-   "slug": "luxury-condominium-amenities",
-   "title": "Luxury Condominium Amenities",
-   "category": "commercial",
+   "slug": "model-house-styling",
+   "title": "Model House Styling",
+   "category": "residential",
+   "size": 200,
+   "tagline": null,
+   "body": [
+    "A 200-sqm collaboration project that beautifully blends modern, Mediterranean, and Filipino design sensibilities. While the initial concept wasn’t mine, I took the reins in curation, site decision-making, and final styling—turning vision into reality.",
+    "Set within one of the newest high-end villages along Daanghari Road, this model home posed a unique challenge: capturing the attention of the South’s luxury market while working within a tight budget and an even tighter timeline. From furniture sourcing to accessory styling, every element was meticulously selected and installed in just three weeks.",
+    "The result? A model house that resonated deeply with buyers—sold just two and a half weeks after completion for ₱56 million.",
+    "A true labor of passion and precision. Every late night, every design call, every styling detail paid off—proof that great design doesn’t always start from scratch; sometimes, it’s about elevating what’s already there and making it unforgettable."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e7c14dec10bc4e918ecc521b4177efa4~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_daf8a2a2fc7c4237b4fbc3131bd21760~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_daf8a2a2fc7c4237b4fbc3131bd21760~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_4bca10fe7e2d4b0490f6b46b9376eb42~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4bca10fe7e2d4b0490f6b46b9376eb42~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_940638265aa2409ab5f4edfe0ccfa431~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_940638265aa2409ab5f4edfe0ccfa431~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_dd2f13f4a172423ea7a2a4bb6c503668~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_dd2f13f4a172423ea7a2a4bb6c503668~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_55f1e32ac1bb49a68ebeb7012fb7fb3d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_55f1e32ac1bb49a68ebeb7012fb7fb3d~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_3968c434b09647e18f7573a4a702f960~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3968c434b09647e18f7573a4a702f960~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_97d5cea87cc44428802131143dd3518a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_97d5cea87cc44428802131143dd3518a~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_927a5ee5baf347a19fa0a193c59ca78f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_927a5ee5baf347a19fa0a193c59ca78f~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_beea4579db574863883242159e78f548~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_beea4579db574863883242159e78f548~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_e345d314ff864127a93c646800cff041~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e345d314ff864127a93c646800cff041~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_8715bce354c04146836f300b91b97465~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8715bce354c04146836f300b91b97465~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_6c81dc1bdca84fb68b561bd71a5c6764~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6c81dc1bdca84fb68b561bd71a5c6764~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_80b10496855d429794576866af9b176f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_80b10496855d429794576866af9b176f~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_123f75fa4c7a41a993bdaaac8ac4d29e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_123f75fa4c7a41a993bdaaac8ac4d29e~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_0063ed1072bc453783819fde3148c22a~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0063ed1072bc453783819fde3148c22a~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_3221dbd828c241dd939eee8af1222d6b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3221dbd828c241dd939eee8af1222d6b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_33f1d26b0fe446c9bc79a1088e3b2136~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_33f1d26b0fe446c9bc79a1088e3b2136~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_51addb01647944cba3b83e9287eccacc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_51addb01647944cba3b83e9287eccacc~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ff5755d547c0413eb72081603e01e1e8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ff5755d547c0413eb72081603e01e1e8~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_659e1ce52ac44f209a7e73fc053a429b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_659e1ce52ac44f209a7e73fc053a429b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_c2284a68537a4f96bb8c36735c92d113~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c2284a68537a4f96bb8c36735c92d113~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_47efce31029548a78d6c049bd50578aa~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_47efce31029548a78d6c049bd50578aa~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_72c785ffc23a429ca853d0b1ce4112a6~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_72c785ffc23a429ca853d0b1ce4112a6~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_eb18ed83e5664dd880b8bfaf76bf82cb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_eb18ed83e5664dd880b8bfaf76bf82cb~mv2.jpg"
+   ],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "bachelors-pad",
+   "title": "Bachelor’s Pad",
+   "category": "residential",
+   "size": 55,
+   "tagline": null,
+   "body": [
+    "Tucked in the heart of Mandaluyong’s CBD, this 55-sqm studio loft belongs to a young IT professional based in Singapore. The design direction? Masculine, worldly, and unapologetically raw.",
+    "Weathered finishes, vintage accents, and travel-sourced collectibles tell the story of a well-traveled soul. Cement walls, burnt brick, weathered wood, and black metal come together to create an industrial palette that feels both rugged and refined.",
+    "Personal touches elevate the space — from a world map mural done in collaboration with the owner’s uncle, to custom furniture handcrafted by the client himself using reclaimed pallets and old caster wheels. Each piece, a testament to craft, creativity, and character.",
+    "The result is a loft that celebrates contrasts — old and new, raw and refined, personal and timeless. A statement space that doesn’t just speak of design, but of stories well-lived."
+   ],
+   "press": [
+    "This loft type condo is the industrial home of your dreams",
+    "Top 10 best condos of 2017"
+   ],
+   "cover": "https://static.wixstatic.com/media/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b54c625699a44b04899f77d0bbaac7d1~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_e9b5da2fbfdb4459a91dc445c817321d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e9b5da2fbfdb4459a91dc445c817321d~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ede51b03ae4a4bd59d931c4299b0e3a4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ede51b03ae4a4bd59d931c4299b0e3a4~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_4054ef975af84e9cae146586c2823fca~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4054ef975af84e9cae146586c2823fca~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_9532ec9ce064419d8c709d3725412db1~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9532ec9ce064419d8c709d3725412db1~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_b961883456d54f738ef7e5a51a4f2e7d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b961883456d54f738ef7e5a51a4f2e7d~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_a44a8a3643624399a8d5846cecac394f~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_a44a8a3643624399a8d5846cecac394f~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_de7f2ec4991a4f3aae1eab2b49df70b7~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_de7f2ec4991a4f3aae1eab2b49df70b7~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_2ea5516615f341598295d4c8568f13f3~mv2.jpeg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_2ea5516615f341598295d4c8568f13f3~mv2.jpeg",
+    "https://static.wixstatic.com/media/a54808_def2810ef7f04697af9aa2f78c66a534~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_def2810ef7f04697af9aa2f78c66a534~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_0319caf68f3941c0875a278f25f19b16~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_0319caf68f3941c0875a278f25f19b16~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_669ee1f5a445414cb44a8e0522caa823~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_669ee1f5a445414cb44a8e0522caa823~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_838d8956c889431d9da95f93f3cd9a74~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_838d8956c889431d9da95f93f3cd9a74~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_aefcb2d6046c4ffcbf0db6a7463bac14~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_aefcb2d6046c4ffcbf0db6a7463bac14~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_8a8bd1f134c74bef8fc73e8d756bcb9c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8a8bd1f134c74bef8fc73e8d756bcb9c~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_c3771d3f288b4524a1e37a91765fe306~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c3771d3f288b4524a1e37a91765fe306~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_f755cc337ba2491fb4d691fa20ede92d~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_f755cc337ba2491fb4d691fa20ede92d~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_11f1149595c14b4a94a1b55ac4d70ade~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_11f1149595c14b4a94a1b55ac4d70ade~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_c6aa9bd3c3114374b0cefa2d2737e031~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_c6aa9bd3c3114374b0cefa2d2737e031~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_4570737c8f7f4130aa3fb8297cbd13cc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_4570737c8f7f4130aa3fb8297cbd13cc~mv2.jpg"
+   ],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "amore-portofino",
+   "title": "Amore Portofino",
+   "category": "residential",
    "size": null,
    "tagline": null,
    "body": [
-    "Still rising amid one of Metro Manila’s most dynamic business districts, this upcoming development is set to be the first of its kind — a bold statement of modern luxury and urban sophistication.",
-    "Designed to captivate the Class A and up market, every element of this project has been carefully envisioned to impress even the most discerning eye. From premium finishes to thoughtfully curated fixtures, the design celebrates refined taste and quiet opulence — a true benchmark of contemporary elegance in city living.",
-    "Currently in its construction phase, this condominium stands as one of the projects I am most proud to have been part of from the conceptual stage. It’s a creation that reflects both ambition and artistry — a project that promises to make its mark once completed.",
-    "The countdown continues — tick tock, tick tock."
+    "Photos and write-up to follow."
    ],
    "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_df40dd6a6e8442098be8cb4747267601~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_df40dd6a6e8442098be8cb4747267601~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_e905ebef0c854132903ac2842e291e01~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e905ebef0c854132903ac2842e291e01~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_bad918c5b9e3498b9606fc3126db5fc3~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bad918c5b9e3498b9606fc3126db5fc3~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ce2901450d974167b5b9b1339ccc54ce~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ce2901450d974167b5b9b1339ccc54ce~mv2.jpg"
-   ],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
    "featured": false,
-   "listed": false
-  },
-  {
-   "slug": "village-amenities",
-   "title": "Village Amenities",
-   "category": "commercial",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "This project pushed me in all the right ways. I’ve always been rooted in residential design, so stepping into a clubhouse with soaring ceilings and walls of glass was both exciting and intimidating. The shell itself demanded creativity — it wasn’t just about making it look good, but making it work.",
-    "I approached it the way I always do: multiple minds, one vision. We blended modern and Scandinavian sensibilities to bring warmth, function, and personality into the vast space. The floating ceiling mounted on the trusses became the hero — solving both lighting and shading issues while serving as a defining design feature.",
-    "From there, everything fell into rhythm. Wood-finished beams, stone-wrapped counters, and lounge-style furniture softened the architecture and brought a casual, nature-inspired feel. Once the lobby came together, the rest of the clubhouse followed effortlessly.",
-    "What started as one of my most challenging projects turned into one of the most fulfilling - proof that stepping out of your comfort zone can lead to something truly remarkable."
-   ],
-   "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_5dd8ac1e38814c0aa90d6d26a970ebb8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5dd8ac1e38814c0aa90d6d26a970ebb8~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_825bb2072cb447eb8862660207db85c4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_825bb2072cb447eb8862660207db85c4~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_9b6942ef5c014681bd5f1503e3ac76dd~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9b6942ef5c014681bd5f1503e3ac76dd~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_8850fa69b3fa4d9b93c1cc7ce0a7e680~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8850fa69b3fa4d9b93c1cc7ce0a7e680~mv2.jpg"
-   ],
-   "featured": false,
-   "listed": false
+   "listed": true
   },
   {
    "slug": "glow-up-loft",
@@ -447,6 +430,179 @@
    "listed": true
   },
   {
+   "slug": "teoville-west",
+   "title": "Teoville West",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "model-unit",
+   "title": "Model Unit",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "A model unit remains one of the most powerful tools in real estate—an essential bridge between sellers and prospective buyers. Regardless of project type, market tier, or location, it offers a tangible experience that allows clients to envision their future home.",
+    "For this particular condominium project in Laguna, the focus was a 25-square-meter studio unit designed with timeless appeal. The approach was simple yet strategic: keep it clean, elegant, and universally inviting. Most walls were painted in a soft off-white, creating a bright and airy canvas, accented by subtle hints of blue and yellow for character and warmth.",
+    "Furniture selections were sourced from various suppliers—some mid-range, others high-end—proving that thoughtful curation matters more than price tags. Accessories, though modest in origin, were styled in a way that elevated the space, achieving a look that feels both refined and effortless.",
+    "The result spoke for itself. Just days after the unit’s completion, foot traffic surged, and the sales team quickly ran out of negotiation areas to accommodate the influx of interested buyers.",
+    "A clear sign of success—the design did exactly what it was meant to do."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ecef70a5d52242d0a3886abbef507509~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ecef70a5d52242d0a3886abbef507509~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_8d6990eea7694f1a9f96970547298d7c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8d6990eea7694f1a9f96970547298d7c~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_3a54565ecbff4f21a6479c9ccb21063e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3a54565ecbff4f21a6479c9ccb21063e~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_b0d89c5da0e24ccc91aaf2119da13bfc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b0d89c5da0e24ccc91aaf2119da13bfc~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_b12f9cf3f9524adaac58a91150afd20b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b12f9cf3f9524adaac58a91150afd20b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_bfccff94509648fdac63e636b42933f8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bfccff94509648fdac63e636b42933f8~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_1eeb9cada49340dbbbed7fc75841f1c9~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1eeb9cada49340dbbbed7fc75841f1c9~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_1d93b044986d4ae7b3c02a774a533ce2~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1d93b044986d4ae7b3c02a774a533ce2~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_fdd98c60058a42b3bb30e9e6f5568100~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_fdd98c60058a42b3bb30e9e6f5568100~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_97da9bf690b4427b9cc333582d90bd25~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_97da9bf690b4427b9cc333582d90bd25~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_358fb8532ae5407b902a1214397a3806~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_358fb8532ae5407b902a1214397a3806~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ea01c9ca98ca4b19b08345eabba3af29~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ea01c9ca98ca4b19b08345eabba3af29~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_1a7a83f92e8441de9927e7c6a3f50add~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1a7a83f92e8441de9927e7c6a3f50add~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_6b3fe9ffc59c422eb83b1b1136801a25~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6b3fe9ffc59c422eb83b1b1136801a25~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_80bb1a4e78b444c9bd540ac00eff9221~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_80bb1a4e78b444c9bd540ac00eff9221~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_d28cff5072e246db9049ca4a1b4e259b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d28cff5072e246db9049ca4a1b4e259b~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_d242ff05ecf845719ee6b6c8b474e659~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d242ff05ecf845719ee6b6c8b474e659~mv2.jpg"
+   ],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "townhouse-a",
+   "title": "Townhouse A",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "8e-east-gallery-place",
+   "title": "8E East Gallery Place",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "alabang-west-clubhouse",
+   "title": "Alabang West Clubhouse",
+   "category": "commercial",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "32mn-one-uptown-residence",
+   "title": "32MN One Uptown Residence",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "bellevue",
+   "title": "Bellevue",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "10b-las-vegas",
+   "title": "10B Las Vegas",
+   "category": "residential",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Photos and write-up to follow."
+   ],
+   "press": [],
+   "placeholder": true,
+   "cover": null,
+   "images": [],
+   "featured": false,
+   "listed": true
+  },
+  {
+   "slug": "barkhaus",
+   "title": "Barkhaus",
+   "category": "commercial",
+   "size": null,
+   "tagline": "Pet grooming salon and retail.",
+   "body": [
+    "A reception wrapped in terrazzo over a fluted-wood base, arched display niches lit by globe pendants, and grooming stations set behind framed glass — the space drawn in this site’s opening sequence.",
+    "Images are renders from the design model."
+   ],
+   "press": [],
+   "placeholderCopy": true,
+   "cover": "./assets/hero/finished.webp",
+   "images": [
+    "./assets/hero/finished.webp",
+    "./assets/projects/barkhaus/arches.webp",
+    "./assets/projects/barkhaus/grooming.webp",
+    "./assets/projects/barkhaus/shelving.webp",
+    "./assets/projects/barkhaus/wash-arch.webp"
+   ],
+   "featured": false,
+   "listed": false
+  },
+  {
    "slug": "industrial-filipino-fusion",
    "title": "Industrial Filipino Fusion",
    "category": "residential",
@@ -473,6 +629,30 @@
     "https://static.wixstatic.com/media/a54808_3d9f3957db804be2af3198d49a926fc6~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3d9f3957db804be2af3198d49a926fc6~mv2.png",
     "https://static.wixstatic.com/media/a54808_1ecfbbf6d5244b4baa0b9f50594c9aa3~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1ecfbbf6d5244b4baa0b9f50594c9aa3~mv2.png",
     "https://static.wixstatic.com/media/a54808_cabfd5eb05574aed8ef47df85713c83f~mv2.png/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_cabfd5eb05574aed8ef47df85713c83f~mv2.png"
+   ],
+   "featured": false,
+   "listed": false
+  },
+  {
+   "slug": "luxury-condominium-amenities",
+   "title": "Luxury Condominium Amenities",
+   "category": "commercial",
+   "size": null,
+   "tagline": null,
+   "body": [
+    "Still rising amid one of Metro Manila’s most dynamic business districts, this upcoming development is set to be the first of its kind — a bold statement of modern luxury and urban sophistication.",
+    "Designed to captivate the Class A and up market, every element of this project has been carefully envisioned to impress even the most discerning eye. From premium finishes to thoughtfully curated fixtures, the design celebrates refined taste and quiet opulence — a true benchmark of contemporary elegance in city living.",
+    "Currently in its construction phase, this condominium stands as one of the projects I am most proud to have been part of from the conceptual stage. It’s a creation that reflects both ambition and artistry — a project that promises to make its mark once completed.",
+    "The countdown continues — tick tock, tick tock."
+   ],
+   "press": [],
+   "cover": "https://static.wixstatic.com/media/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_78433f00cbaf4b0fa30e81947930030e~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_df40dd6a6e8442098be8cb4747267601~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_df40dd6a6e8442098be8cb4747267601~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_e905ebef0c854132903ac2842e291e01~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_e905ebef0c854132903ac2842e291e01~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_bad918c5b9e3498b9606fc3126db5fc3~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bad918c5b9e3498b9606fc3126db5fc3~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_ce2901450d974167b5b9b1339ccc54ce~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ce2901450d974167b5b9b1339ccc54ce~mv2.jpg"
    ],
    "featured": false,
    "listed": false
@@ -571,44 +751,6 @@
    "listed": false
   },
   {
-   "slug": "model-unit",
-   "title": "Model Unit",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "A model unit remains one of the most powerful tools in real estate—an essential bridge between sellers and prospective buyers. Regardless of project type, market tier, or location, it offers a tangible experience that allows clients to envision their future home.",
-    "For this particular condominium project in Laguna, the focus was a 25-square-meter studio unit designed with timeless appeal. The approach was simple yet strategic: keep it clean, elegant, and universally inviting. Most walls were painted in a soft off-white, creating a bright and airy canvas, accented by subtle hints of blue and yellow for character and warmth.",
-    "Furniture selections were sourced from various suppliers—some mid-range, others high-end—proving that thoughtful curation matters more than price tags. Accessories, though modest in origin, were styled in a way that elevated the space, achieving a look that feels both refined and effortless.",
-    "The result spoke for itself. Just days after the unit’s completion, foot traffic surged, and the sales team quickly ran out of negotiation areas to accommodate the influx of interested buyers.",
-    "A clear sign of success—the design did exactly what it was meant to do."
-   ],
-   "press": [],
-   "cover": "https://static.wixstatic.com/media/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg",
-   "images": [
-    "https://static.wixstatic.com/media/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9cd49f2e55f041ec9526ebfd4faa55cb~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ecef70a5d52242d0a3886abbef507509~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ecef70a5d52242d0a3886abbef507509~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_8d6990eea7694f1a9f96970547298d7c~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8d6990eea7694f1a9f96970547298d7c~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_3a54565ecbff4f21a6479c9ccb21063e~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_3a54565ecbff4f21a6479c9ccb21063e~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_b0d89c5da0e24ccc91aaf2119da13bfc~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b0d89c5da0e24ccc91aaf2119da13bfc~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_b12f9cf3f9524adaac58a91150afd20b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_b12f9cf3f9524adaac58a91150afd20b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_bfccff94509648fdac63e636b42933f8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_bfccff94509648fdac63e636b42933f8~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_1eeb9cada49340dbbbed7fc75841f1c9~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1eeb9cada49340dbbbed7fc75841f1c9~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_1d93b044986d4ae7b3c02a774a533ce2~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1d93b044986d4ae7b3c02a774a533ce2~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_fdd98c60058a42b3bb30e9e6f5568100~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_fdd98c60058a42b3bb30e9e6f5568100~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_97da9bf690b4427b9cc333582d90bd25~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_97da9bf690b4427b9cc333582d90bd25~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_358fb8532ae5407b902a1214397a3806~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_358fb8532ae5407b902a1214397a3806~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_ea01c9ca98ca4b19b08345eabba3af29~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_ea01c9ca98ca4b19b08345eabba3af29~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_1a7a83f92e8441de9927e7c6a3f50add~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_1a7a83f92e8441de9927e7c6a3f50add~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_6b3fe9ffc59c422eb83b1b1136801a25~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_6b3fe9ffc59c422eb83b1b1136801a25~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_80bb1a4e78b444c9bd540ac00eff9221~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_80bb1a4e78b444c9bd540ac00eff9221~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_d28cff5072e246db9049ca4a1b4e259b~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d28cff5072e246db9049ca4a1b4e259b~mv2.jpg",
-    "https://static.wixstatic.com/media/a54808_d242ff05ecf845719ee6b6c8b474e659~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_d242ff05ecf845719ee6b6c8b474e659~mv2.jpg"
-   ],
-   "featured": false,
-   "listed": true
-  },
-  {
    "slug": "scandinavian-duplex",
    "title": "Scandinavian Duplex Model House",
    "category": "residential",
@@ -654,148 +796,28 @@
    "listed": false
   },
   {
-   "slug": "8e-east-gallery-place",
-   "title": "8E East Gallery Place",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "10b-las-vegas",
-   "title": "10B Las Vegas",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "32mn-one-uptown-residence",
-   "title": "32MN One Uptown Residence",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "amore-portofino",
-   "title": "Amore Portofino",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "barkhaus-estancia",
-   "title": "Barkhaus Estancia",
+   "slug": "village-amenities",
+   "title": "Village Amenities",
    "category": "commercial",
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "This project pushed me in all the right ways. I’ve always been rooted in residential design, so stepping into a clubhouse with soaring ceilings and walls of glass was both exciting and intimidating. The shell itself demanded creativity — it wasn’t just about making it look good, but making it work.",
+    "I approached it the way I always do: multiple minds, one vision. We blended modern and Scandinavian sensibilities to bring warmth, function, and personality into the vast space. The floating ceiling mounted on the trusses became the hero — solving both lighting and shading issues while serving as a defining design feature.",
+    "From there, everything fell into rhythm. Wood-finished beams, stone-wrapped counters, and lounge-style furniture softened the architecture and brought a casual, nature-inspired feel. Once the lobby came together, the rest of the clubhouse followed effortlessly.",
+    "What started as one of my most challenging projects turned into one of the most fulfilling - proof that stepping out of your comfort zone can lead to something truly remarkable."
    ],
    "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "bellevue",
-   "title": "Bellevue",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
+   "cover": "https://static.wixstatic.com/media/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg/v1/fit/w_900,h_900,q_88,enc_avif,quality_auto/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg",
+   "images": [
+    "https://static.wixstatic.com/media/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9b88b36ca56e44e48eab05223177b608~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_5dd8ac1e38814c0aa90d6d26a970ebb8~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_5dd8ac1e38814c0aa90d6d26a970ebb8~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_825bb2072cb447eb8862660207db85c4~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_825bb2072cb447eb8862660207db85c4~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_9b6942ef5c014681bd5f1503e3ac76dd~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_9b6942ef5c014681bd5f1503e3ac76dd~mv2.jpg",
+    "https://static.wixstatic.com/media/a54808_8850fa69b3fa4d9b93c1cc7ce0a7e680~mv2.jpg/v1/fit/w_1920,h_1920,q_88,enc_avif,quality_auto/a54808_8850fa69b3fa4d9b93c1cc7ce0a7e680~mv2.jpg"
    ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
    "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "teoville-west",
-   "title": "Teoville West",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "townhouse-a",
-   "title": "Townhouse A",
-   "category": "residential",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
-  },
-  {
-   "slug": "alabang-west-clubhouse",
-   "title": "Alabang West Clubhouse",
-   "category": "commercial",
-   "size": null,
-   "tagline": null,
-   "body": [
-    "Photos and write-up to follow."
-   ],
-   "press": [],
-   "placeholder": true,
-   "cover": null,
-   "images": [],
-   "featured": false,
-   "listed": true
+   "listed": false
   }
  ]
 }
