@@ -1,9 +1,9 @@
 // Full-screen project view. Not a separate page: it opens over whichever page
 // you are on, driven by the URL hash (#project/<slug>), so every project has a
 // shareable link, the back button closes it, and links between projects work.
-import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=e00c4cf049';
+import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=347cdf8115';
 import { openLightbox } from './lightbox.js?v=724087b96f';
-import { observeReveals } from './motion.js?v=bee42f81cc';
+import { observeReveals } from './motion.js?v=89b5f7909e';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let view, scroller, lastFocus = null, current = null;
@@ -33,7 +33,6 @@ function render(p, listed) {
   const i = listed.findIndex(x => x.slug === p.slug);
   const next = listed[(i + 1) % listed.length];
   const [hero, ...rest] = p.images;
-  const position = i >= 0 ? `${String(i + 1).padStart(2, '0')} / ${listed.length} · ` : '';
 
   // Every photo opens the full-screen viewer at that photo.
   const openAt = (k, from) => openLightbox(p.images, k, { title: p.title, returnFocus: from });
@@ -46,7 +45,7 @@ function render(p, listed) {
     hero ? media(hero, `${p.title} — main view`, false) : null,
     hero ? el('button', { className: 'pv-hero-open', type: 'button', textContent: `View all ${p.images.length} photos`, onclick: e => openAt(0, e.currentTarget) }) : null,
     el('div', { className: 'pv-hero-copy' },
-      el('p', { className: 'eyebrow', textContent: position + label(p) }),
+      el('p', { className: 'pv-kind', textContent: label(p) }),
       el('h1', { id: 'pv-title', textContent: p.title }),
       p.tagline ? el('p', { className: 'pv-tagline', textContent: p.tagline }) : null));
 
@@ -63,13 +62,13 @@ function render(p, listed) {
         media(src, `${p.title} — view ${k + 2}`, true)))));
   gallery.querySelectorAll('.pv-media').forEach(b => { b.dataset.reveal = 'media'; b.dataset.stagger = ''; b.dataset.cursor = 'Open'; });
   head.querySelector('h1').dataset.reveal = 'lines';
-  head.querySelectorAll('.eyebrow, .pv-tagline, .pv-hero-open').forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${.15 + i * .12}s`); });
+  head.querySelectorAll('.pv-kind, .pv-tagline, .pv-hero-open').forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${.15 + i * .12}s`); });
   [meta, story.querySelector('.pv-body')].forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${i * .12}s`); });
 
   const foot = el('footer', { className: 'pv-next' },
     el('a', { className: 'pv-all text-link', href: './work.html', textContent: 'All projects' }),
     el('a', { className: 'pv-next-link', href: projectHash(next.slug) },
-      el('span', { className: 'eyebrow', textContent: 'Next project' }),
+      el('small', { textContent: 'Next' }),
       el('strong', { textContent: next.title })));
 
   foot.dataset.reveal = '';
@@ -82,7 +81,7 @@ function render(p, listed) {
 // The card for a project, if it is on screen: its photo grows into the cover on
 // open and the cover shrinks back into it on close (View Transitions, where supported).
 function cardMedia(slug) {
-  const m = document.querySelector(`.project-card[href$="#project/${slug}"] .card-media`);
+  const m = document.querySelector(`.project-card[href$="#project/${slug}"]`);
   if (!m) return null;
   const r = m.getBoundingClientRect();
   return r.bottom > 0 && r.top < innerHeight && r.width > 0 ? m : null;

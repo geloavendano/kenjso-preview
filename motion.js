@@ -1,11 +1,12 @@
 // Motion for the whole site, in one place. Everything here is progressive: the
 // page is complete without it, and all of it stands down for reduced motion.
 //
-//   reveals    [data-reveal] fades up · ="lines" headlines rise line by line out
-//              of a mask · ="media" photos open from a mask while settling back
-//   parallax   [data-parallax] drifts inside its frame as it crosses the screen
-//   hero pin   reports how far the next section has covered the pinned hero
-//   pointer    a small label ("View", "Open") follows the pointer over [data-cursor]
+//   reveals     [data-reveal] fades up · ="lines" headlines rise line by line out
+//               of a mask · ="media" photos open from a mask while settling back
+//   grid build  project tiles travel into place with the scroll, a few at a time,
+//               rest as an aligned grid, then leave the top the same way
+//   hero pin    reports how far the next section has covered the pinned hero
+//   pointer     a small label ("View", "Open") follows the pointer over [data-cursor]
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const fine = matchMedia('(hover: hover) and (pointer: fine)');
@@ -79,23 +80,41 @@ export function observeReveals(scope = document, root = null) {
   });
 }
 
-// ---- Parallax ---------------------------------------------------------------------
-// Each element drifts by (distance of its frame from the screen's middle) × factor,
-// capped by the spare height it has inside the frame.
-const drifting = new Set();
-const driftIO = new IntersectionObserver(es => es.forEach(e => e.isIntersecting ? drifting.add(e.target) : drifting.delete(e.target)), { rootMargin: '20% 0px' });
-export function observeParallax(scope = document) {
-  if (reduced.matches) return;
-  scope.querySelectorAll('[data-parallax]').forEach(el => driftIO.observe(el));
-  schedule();
+// ---- Grid build ---------------------------------------------------------------------
+// Each tile's place in the grid is fixed; only where it is *drawn* moves. As a row
+// comes up from the bottom of the screen its tiles hang back by different amounts
+// and catch up one after another, so the row assembles. Through the middle of the
+// screen the grid is whole. Near the top the tiles run ahead in the same order, so
+// the row comes apart the way it came together.
+const LAG = [0, .62, .28, .9, .45, .75];        // per column: who arrives first, who last
+const grids = new Set();
+const clamp01 = x => Math.max(0, Math.min(1, x));
+const easeOut = t => 1 - (1 - t) ** 3;
+const easeIn = t => t * t;
+
+export function observeBuild(grid) {
+  if (reduced.matches || !grid) return;
+  grids.add(grid); schedule();
 }
-function drift() {
-  const mid = innerHeight / 2;
-  for (const el of drifting) {
-    const frame = el.parentElement.getBoundingClientRect();
-    const spare = (el.offsetHeight - frame.height) / 2;
-    const y = Math.max(-spare, Math.min(spare, (frame.top + frame.height / 2 - mid) * -(parseFloat(el.dataset.parallax) || .1)));
-    el.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
+function build() {
+  const vh = innerHeight;
+  const far = Math.min(vh * .42, 340);              // how far below its place a tile starts
+  for (const grid of grids) {
+    const box = grid.getBoundingClientRect();
+    if (box.bottom < -far || box.top > vh + far) continue;
+    const tiles = [...grid.children].filter(t => !t.hidden && t.dataset.leaving === undefined);
+    const lefts = [...new Set(tiles.map(t => t.offsetLeft))].sort((a, b) => a - b);
+    for (const t of tiles) {
+      const top = box.top + t.offsetTop, bottom = top + t.offsetHeight;     // its resting place on screen
+      const lag = LAG[lefts.indexOf(t.offsetLeft) % LAG.length];
+      // arriving: 0 as its top reaches the bottom edge, 1 once it is half-way up the screen
+      const arrive = clamp01(((vh - top) / (vh * .5) - lag * .4) / .6);
+      // leaving: starts while the tile is still whole (its bottom just above mid-screen)
+      const leave = clamp01(((vh * .46 - bottom) / (vh * .46) - lag * .35) / .65);
+      // never further than the tile's own height, so a short tile can't run into the headline
+      const y = (1 - easeOut(arrive)) * far - easeIn(leave) * Math.min(far * .8, t.offsetHeight * .9);
+      t.style.translate = Math.abs(y) < .5 ? '' : `0 ${y.toFixed(1)}px`;
+    }
   }
 }
 
@@ -111,7 +130,7 @@ function heroProgress() {
 }
 
 let ticking = false;
-function schedule() { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; heroProgress(); drift(); }); } }
+function schedule() { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; heroProgress(); build(); }); } }
 
 // ---- Pointer label ---------------------------------------------------------------------
 function initPointer() {
@@ -142,9 +161,10 @@ function initPointer() {
 export function initMotion() {
   // Headlines are measured into lines, so wait for the real fonts.
   (document.fonts?.ready ?? Promise.resolve()).then(() => observeReveals());
-  observeParallax();
   addEventListener('scroll', schedule, { passive: true });
   addEventListener('resize', schedule);
+  addEventListener('grid:changed', schedule);
+  addEventListener('load', schedule);
   heroProgress();
   initPointer();
 }

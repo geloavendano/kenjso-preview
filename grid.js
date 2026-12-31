@@ -1,31 +1,19 @@
 // Project tiles + animated filtering, shared by the home page and the portfolio.
-import { projectHash, label, facts } from './projects.js?v=e00c4cf049';
+import { projectHash, label, facts } from './projects.js?v=347cdf8115';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const EASE = 'cubic-bezier(.2,.7,.2,1)';
 
-// A card is a framed photo with its caption underneath. The photo sits in a
-// taller inner layer (.card-shift) so it can drift inside the frame on scroll.
+// A card is a photo with its caption laid over the foot of it.
 export function projectCard(p, { showSize = false } = {}) {
   const el = (tag, props, ...kids) => { const n = Object.assign(document.createElement(tag), props); n.append(...kids); return n; };
   const a = el('a', { className: 'project-card', href: projectHash(p.slug) });
   a.dataset.category = p.category; a.dataset.cursor = 'View';
-  const media = el('span', { className: 'card-media' });
-  media.dataset.reveal = 'media'; media.dataset.stagger = '';
-  if (p.cover) {
-    const shift = el('span', { className: 'card-shift' },
-      el('img', { src: p.cover, alt: `${p.title}, interior by Kenj So`, loading: 'lazy', decoding: 'async' }));
-    shift.dataset.parallax = '0.09';
-    media.append(shift);
-  } else {
-    media.append(el('span', { className: 'card-placeholder', textContent: 'Photos to follow' }));
-    a.classList.add('is-placeholder');
-  }
-  const caption = el('span', { className: 'card-caption' },
+  if (p.cover) a.append(el('img', { src: p.cover, alt: `${p.title}, interior by Kenj So`, loading: 'lazy', decoding: 'async' }));
+  else { a.append(el('span', { className: 'card-placeholder', textContent: 'Photos to follow' })); a.classList.add('is-placeholder'); }
+  a.append(el('span', { className: 'project-caption' },
     el('strong', { textContent: p.title }),
-    el('span', { className: 'card-meta', textContent: (showSize ? facts(p) : [label(p)]).join(' · ') }));
-  caption.dataset.reveal = '';
-  a.append(media, caption);
+    el('span', { textContent: (showSize ? facts(p) : [label(p)]).join(' · ') })));
   return a;
 }
 
@@ -40,7 +28,7 @@ export function filterGrid(grid, filter) {
   const gridBox = grid.getBoundingClientRect();
   grid.getAnimations().forEach(a => a.cancel());
   const first = new Map(tiles.filter(el => !el.hidden).map(el => [el, el.getBoundingClientRect()]));
-  tiles.forEach(el => { el.getAnimations().forEach(a => a.cancel()); el.style.cssText = ''; delete el.dataset.leaving; });
+  tiles.forEach(el => { el.getAnimations().forEach(a => a.cancel()); const t = el.style.translate; el.style.cssText = ''; el.style.translate = t; delete el.dataset.leaving; });
 
   if (reduced.matches) {
     tiles.forEach(el => { el.hidden = !wants(el); });
@@ -54,7 +42,8 @@ export function filterGrid(grid, filter) {
     const r = first.get(el);
     Object.assign(el.style, { position: 'absolute', margin: 0, zIndex: 0, pointerEvents: 'none',
       left: `${r.left - gridBox.left}px`, top: `${r.top - gridBox.top}px`, width: `${r.width}px`, height: `${r.height}px` });
-    el.dataset.leaving = '';        // stops counting towards the column stagger straight away
+    el.style.translate = 'none';    // its measured place already includes any scroll offset
+    el.dataset.leaving = '';        // and the scroll-build leaves it alone while it fades
   });
   entering.forEach(el => { el.hidden = false; });
   grid.classList.toggle('filtered', filter !== 'all');
@@ -87,5 +76,6 @@ export function bindFilters(buttons, grid, onChange) {
     buttons.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
     filterGrid(grid, b.dataset.filter);
     onChange?.(b.dataset.filter);
+    dispatchEvent(new Event('grid:changed'));     // tiles moved: let the scroll-build re-measure
   }));
 }

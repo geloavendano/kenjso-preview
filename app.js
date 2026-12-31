@@ -1,10 +1,10 @@
 // Home page.
-import { loadProjects } from './projects.js?v=e00c4cf049';
-import { projectCard, bindFilters } from './grid.js?v=ee4b432c59';
-import { initProjectView } from './project-view.js?v=fba0923f9f';
+import { loadProjects } from './projects.js?v=347cdf8115';
+import { projectCard, bindFilters } from './grid.js?v=ecbe081f9b';
+import { initProjectView } from './project-view.js?v=c76058b307';
 import { initNav } from './nav.js?v=b1556581c0';
 import { initSketches } from './sketches.js?v=eaee220d31';
-import { initMotion, observeReveals, observeParallax } from './motion.js?v=bee42f81cc';
+import { initMotion, observeBuild } from './motion.js?v=89b5f7909e';
 
 const grid = document.querySelector('#project-grid');
 
@@ -13,9 +13,11 @@ async function projects() {
     const data = await loadProjects();
     const listed = data.projects.filter(p => p.listed);
     listed.filter(p => p.featured).forEach(p => grid.append(projectCard(p)));
-    document.querySelector('#all-count').textContent = `All ${listed.length} projects`;
+    const more = Object.assign(document.createElement('a'), { className: 'more-projects', href: './work.html' });
+    more.append(Object.assign(document.createElement('span'), { textContent: `All ${listed.length} projects` }));
+    grid.append(more);
     bindFilters([...document.querySelectorAll('#work [data-filter]')], grid);
-    observeReveals(grid); observeParallax(grid);
+    observeBuild(grid);
   } catch (e) { console.error('Project content unavailable', e); }
 }
 
