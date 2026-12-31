@@ -9,7 +9,8 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=0a19abe473">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css?v=a987cb37a7">
 <link rel="stylesheet" href="hero-sweep.css?v=600a5cd5b3">
 </head>
 <body>
@@ -27,52 +28,57 @@
   <div class="sweep-art" id="sweep-art" aria-hidden="true"><img id="sweep-still" alt=""><canvas id="sweep"></canvas></div>
   <div class="sweep-scrim" aria-hidden="true"></div>
   <div class="hero-copy">
-    <h1 id="hero-title">Kenj So</h1>
-    <p class="discipline">Interior Design</p>
-    <p class="intro">Homes, model units and commercial spaces, designed with practical aesthetics for modern living.</p>
-    <div class="hero-links"><a class="button leather" href="#work">View projects</a><a class="text-link" href="#connect">Contact</a></div>
+    <h1 id="hero-title" data-reveal="lines">Kenj So</h1>
+    <p class="discipline" data-reveal style="--d:.25s">Interior Design</p>
+    <p class="intro" data-reveal style="--d:.4s">Homes, model units and commercial spaces, designed with practical aesthetics for modern living.</p>
+    <div class="hero-links" data-reveal style="--d:.55s"><a class="button leather" href="#work">View projects</a><a class="text-link" href="#connect">Contact</a></div>
   </div>
+  <a class="scroll-cue" href="#work">Scroll</a>
 </section>
 
 <section id="work" class="work" aria-labelledby="work-title">
-  <div class="section-top"><p class="eyebrow">Selected work</p><p class="lede">Designing 26-sqm studios to 700-sqm family homes</p></div>
-  <div id="project-grid" class="project-grid">
-    <div class="project-index leather">
-      <h2 id="work-title">Projects</h2>
-      <div class="filters" role="group" aria-label="Project category">
-        <button data-filter="all" aria-pressed="true">All</button>
-        <button data-filter="residential" aria-pressed="false">Residential</button>
-        <button data-filter="commercial" aria-pressed="false">Commercial</button>
-      </div>
+  <header class="work-head">
+    <p class="eyebrow" data-reveal>Selected work</p>
+    <h2 id="work-title" class="statement" data-reveal="lines">Designing 26-&NoBreak;sqm studios to 700-&NoBreak;sqm family homes</h2>
+    <div class="filters" role="group" aria-label="Project category" data-reveal style="--d:.3s">
+      <button data-filter="all" aria-pressed="true">All</button>
+      <button data-filter="residential" aria-pressed="false">Residential</button>
+      <button data-filter="commercial" aria-pressed="false">Commercial</button>
     </div>
-  </div>
+  </header>
+  <div id="project-grid" class="project-grid"></div>
+  <a class="all-projects" href="./work.html" data-reveal><span id="all-count">All projects</span><span class="arrow" aria-hidden="true"><span>→</span></span></a>
 </section>
 
 <div class="brass-trim" aria-hidden="true"></div>
 
 <section id="about" class="about" aria-labelledby="about-title">
   <div class="about-spread">
-    <img class="about-portrait" src="assets/portrait/kenj-so.webp?v=2" width="1024" height="1536" alt="IDr. Kenj So, smiling, hands in the pockets of olive trousers" loading="lazy">
-    <h2 id="about-title">It started with my mother’s house.</h2>
-    <p class="byline"><strong>IDr. Kenj So</strong> Registered Practicing Professional</p>
-    <p class="about-lede">Her dream was to build a home from the ground up, and I wanted to be the one to design it. That is how I came to interior design.</p>
-    <div class="about-body">
+    <img class="about-portrait" data-reveal style="--d:.15s" src="assets/portrait/kenj-so.webp?v=2" width="1024" height="1536" alt="IDr. Kenj So, smiling, hands in the pockets of olive trousers" loading="lazy">
+    <p class="eyebrow" data-reveal>About</p>
+    <h2 id="about-title" class="display" data-reveal="lines">It started with my mother’s house.</h2>
+    <p class="byline" data-reveal style="--d:.2s"><strong>IDr. Kenj So</strong> Registered Practicing Professional</p>
+    <p class="about-lede" data-reveal>Her dream was to build a home from the ground up, and I wanted to be the one to design it. That is how I came to interior design.</p>
+    <div class="about-body" data-reveal style="--d:.12s">
       <p>I finished my courses at the Philippine School of Interior Design in 2014 and became a licensed interior designer in October 2015. Since then I have designed private homes and condo units, model houses and showrooms, cafés, clinics, pet stores, offices and clubhouses, for clients here and abroad and alongside some of the country’s top design firms and developers.</p>
       <p>My team and I approach all of it the same way: multiple minds, one vision. The aim is practical aesthetics, spaces that look considered and still work for the way you live.</p>
     </div>
   </div>
   <div class="contact" id="connect">
-    <a class="email" href="mailto:idr.kenjso@gmail.com">idr.kenjso@gmail.com</a>
-    <div class="contact-more">
-      <a href="tel:+639778376541">+63 977 837 6541</a>
-      <a href="https://www.instagram.com/iconique.interiors/" target="_blank" rel="noreferrer">Instagram</a>
-      <a href="https://www.facebook.com/Iconique-Interiors-1831429413762339" target="_blank" rel="noreferrer">Facebook</a>
+    <p class="eyebrow" data-reveal>Contact</p>
+    <div class="contact-row">
+      <a class="email draw" href="mailto:idr.kenjso@gmail.com" data-reveal="lines">idr.kenjso@gmail.com</a>
+      <div class="contact-more" data-reveal style="--d:.25s">
+        <a class="draw" href="tel:+639778376541">+63 977 837 6541</a>
+        <a class="draw" href="https://www.instagram.com/iconique.interiors/" target="_blank" rel="noreferrer">Instagram</a>
+        <a class="draw" href="https://www.facebook.com/Iconique-Interiors-1831429413762339" target="_blank" rel="noreferrer">Facebook</a>
+      </div>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="limewash"><span>Kenj So — Interior Design</span><span>© 2026</span></footer>
+<footer class="site-foot"><span>Kenj So — Interior Design</span><a href="#home">Back to top ↑</a><span>© 2026</span></footer>
 
-<script type="module" src="hero-sweep.js?v=ff6f8d1fd6"></script><script type="module" src="app.js?v=bda24532d4"></script>
+<script type="module" src="hero-sweep.js?v=dfa2dc826c"></script><script type="module" src="app.js?v=34053da31c"></script>
 </body></html>

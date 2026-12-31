@@ -9,7 +9,8 @@
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=0a19abe473">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="style.css?v=a987cb37a7">
 </head>
 <body class="portfolio-page">
 <a class="skip" href="#portfolio-grid">Skip to projects</a>
@@ -23,10 +24,10 @@
 
 <main class="portfolio">
   <header class="portfolio-head">
-    <a class="back-home text-link" href="./index.html">Kenj So</a>
-    <h1>Projects</h1>
-    <div class="portfolio-bar">
-      <div class="filters filters-row" role="group" aria-label="Project category">
+    <a class="back-home" href="./index.html" data-reveal>Kenj So</a>
+    <h1 class="display" data-reveal="lines">Projects</h1>
+    <div class="portfolio-bar" data-reveal style="--d:.3s">
+      <div class="filters" role="group" aria-label="Project category">
         <button data-filter="all" aria-pressed="true">All</button>
         <button data-filter="residential" aria-pressed="false">Residential</button>
         <button data-filter="commercial" aria-pressed="false">Commercial</button>
@@ -34,10 +35,10 @@
       <p class="count" id="count" aria-live="polite"></p>
     </div>
   </header>
-  <div id="portfolio-grid" class="portfolio-grid"></div>
+  <div id="portfolio-grid" class="project-grid"></div>
 </main>
 
-<footer class="limewash"><span>Kenj So — Interior Design</span><span>© 2026</span></footer>
+<footer class="site-foot"><span>Kenj So — Interior Design</span><a href="./index.html">Home</a><span>© 2026</span></footer>
 
-<script type="module" src="work.js?v=65228ce216"></script>
+<script type="module" src="work.js?v=8b1ffe6efe"></script>
 </body></html>

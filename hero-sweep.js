@@ -289,7 +289,7 @@ async function start() {
     fly = flightPath(cam, canvasAspect);
   };
 
-  let elapsed = 0, last = 0, visible = true, running = false, frozen = false;
+  let elapsed = 0, last = 0, visible = true, running = false, frozen = false, covered = false;
   const draw = () => {
     const s = timeline(elapsed);
     const v = fly(s.flight);
@@ -304,7 +304,7 @@ async function start() {
   // Runs for as long as the hero is on screen; stops (no frames, no battery)
   // when scrolled away or the tab is hidden, and resumes where it left off.
   const frame = now => {
-    if (!visible || document.hidden || frozen) { running = false; last = 0; return; }
+    if (!visible || covered || document.hidden || frozen) { running = false; last = 0; return; }
     if (last) elapsed += Math.min(now - last, 100) / 1000;
     last = now;
     draw();
@@ -315,6 +315,8 @@ async function start() {
   new ResizeObserver(() => { resize(); draw(); }).observe(canvas);
   new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !frozen) play(); }, { threshold: .05 }).observe(art);
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !frozen) play(); });
+  // The hero is pinned; once the next section has slid fully over it (motion.js), rest.
+  addEventListener('hero:covered', e => { covered = e.detail; if (!covered && !frozen) play(); });
   resize();
   art.dataset.mode = 'live';
 

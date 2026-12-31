@@ -1,8 +1,9 @@
 // Full-screen project view. Not a separate page: it opens over whichever page
 // you are on, driven by the URL hash (#project/<slug>), so every project has a
 // shareable link, the back button closes it, and links between projects work.
-import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=7dcc82f1b3';
+import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=e00c4cf049';
 import { openLightbox } from './lightbox.js?v=724087b96f';
+import { observeReveals } from './motion.js?v=bee42f81cc';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let view, scroller, lastFocus = null, current = null;
@@ -60,6 +61,10 @@ function render(p, listed) {
     ...rest.map((src, k) => el('figure', { className: k % 3 === 0 ? 'wide' : '' },
       el('button', { className: 'pv-media', type: 'button', ariaLabel: `Open photo ${k + 2} of ${p.images.length}`, onclick: e => openAt(k + 1, e.currentTarget) },
         media(src, `${p.title} — view ${k + 2}`, true)))));
+  gallery.querySelectorAll('.pv-media').forEach(b => { b.dataset.reveal = 'media'; b.dataset.stagger = ''; b.dataset.cursor = 'Open'; });
+  head.querySelector('h1').dataset.reveal = 'lines';
+  head.querySelectorAll('.eyebrow, .pv-tagline, .pv-hero-open').forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${.15 + i * .12}s`); });
+  [meta, story.querySelector('.pv-body')].forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${i * .12}s`); });
 
   const foot = el('footer', { className: 'pv-next' },
     el('a', { className: 'pv-all text-link', href: './work.html', textContent: 'All projects' }),
@@ -67,10 +72,22 @@ function render(p, listed) {
       el('span', { className: 'eyebrow', textContent: 'Next project' }),
       el('strong', { textContent: next.title })));
 
+  foot.dataset.reveal = '';
   // The cover photo itself opens the viewer too (anywhere but its button).
   if (hero) head.addEventListener('click', e => { if (!e.target.closest('button, a')) openAt(0, head.querySelector('.pv-hero-open')); });
   scroller.replaceChildren(head, story, gallery, foot);
+  document.fonts.ready.then(() => observeReveals(scroller, scroller));
 }
+
+// The card for a project, if it is on screen: its photo grows into the cover on
+// open and the cover shrinks back into it on close (View Transitions, where supported).
+function cardMedia(slug) {
+  const m = document.querySelector(`.project-card[href$="#project/${slug}"] .card-media`);
+  if (!m) return null;
+  const r = m.getBoundingClientRect();
+  return r.bottom > 0 && r.top < innerHeight && r.width > 0 ? m : null;
+}
+const canMorph = () => !!document.startViewTransition && !reduced.matches;
 
 async function show(slug) {
   if (view && !view.hidden && slug === current) return;   // e.g. Back just closed the photo viewer
@@ -80,27 +97,35 @@ async function show(slug) {
   if (!view) build();
   const wasOpen = !view.hidden;
   if (!wasOpen) lastFocus = document.activeElement;
-  render(p, projects.filter(x => x.listed));
-  current = slug;
-  document.title = `${p.title} — Kenj So`;
-  view.getAnimations().forEach(a => a.cancel());   // a closing fade must not finish over us
-  if (!wasOpen) {
+  const apply = () => {
+    render(p, projects.filter(x => x.listed));
+    current = slug;
+    document.title = `${p.title} — Kenj So`;
+    view.classList.remove('no-shared');
     view.hidden = false;
     document.documentElement.classList.add('pv-open');
-    if (!reduced.matches) view.animate(
-      [{ opacity: 0, clipPath: 'inset(8% 0 0 0)' }, { opacity: 1, clipPath: 'inset(0 0 0 0)' }],
-      { duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)' });
-  } else if (!reduced.matches) {
-    scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, easing: 'ease-out' });
+    // Reset only once the view is displayed: while it is hidden (display: none)
+    // browsers ignore scroll changes and restore the previous project's offset.
+    scroller.scrollTop = 0;
+    view.querySelector('.pv-close').focus({ preventScroll: true });
+  };
+  view.getAnimations().forEach(a => a.cancel());   // a closing fade must not finish over us
+  if (!wasOpen && canMorph()) {
+    const from = cardMedia(slug);
+    if (from) from.style.viewTransitionName = 'project-cover';
+    const t = document.startViewTransition(() => { if (from) from.style.viewTransitionName = ''; apply(); });
+    t.finished.catch(() => {}); t.ready.catch(() => {});      // an interrupted transition is fine
+    return;
   }
-  // Reset only once the view is displayed: while it is hidden (display: none)
-  // browsers ignore scroll changes and restore the previous project's offset.
-  scroller.scrollTop = 0;
-  view.querySelector('.pv-close').focus({ preventScroll: true });
+  apply();
+  if (reduced.matches) return;
+  if (!wasOpen) view.animate([{ opacity: 0, clipPath: 'inset(8% 0 0 0)' }, { opacity: 1, clipPath: 'inset(0 0 0 0)' }], { duration: 650, easing: 'cubic-bezier(.2,.7,.2,1)' });
+  else scroller.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400, easing: 'ease-out' });
 }
 
 function hide() {
   if (!view || view.hidden || !current) return;
+  const slug = current;
   current = null;
   document.title = document.querySelector('meta[name=page-title]')?.content || 'Kenj So — Interior Design';
   const done = () => {
@@ -109,6 +134,15 @@ function hide() {
   };
   if (reduced.matches) return done();
   view.getAnimations().forEach(a => a.cancel());
+  if (canMorph()) {
+    // Shrink the cover back into its card, unless either is out of sight.
+    const to = scroller.scrollTop < innerHeight * .5 ? cardMedia(slug) : null;
+    view.classList.toggle('no-shared', !to);
+    const t = document.startViewTransition(() => { done(); if (to) to.style.viewTransitionName = 'project-cover'; });
+    t.finished.catch(() => {}).finally(() => { if (to) to.style.viewTransitionName = ''; });
+    t.ready.catch(() => {});
+    return;
+  }
   view.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 280, easing: 'ease-in' }).finished.then(done, () => {});
 }
 
