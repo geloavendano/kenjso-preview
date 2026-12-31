@@ -109,10 +109,10 @@ img { max-width: 100%; }
    reads as layers. --p (0 → 1, set in motion.js) is how far it has been covered. */
 .hero { --p: 0; position: sticky; top: 0; z-index: 0; height: 100svh; min-height: 620px; overflow: hidden; }
 .hero::after { content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: #0d0e08; opacity: calc(var(--p) * .62); }
-.hero .sweep-art { transform: scale(calc(1 + var(--p) * .05)); transform-origin: 50% 60%; }
+.hero .sweep-art, .hero .sweep-scrim { transform: translateY(calc(var(--p) * -30svh)); }   /* the room drifts up at a third of the scroll */
 .hero-copy {
   position: absolute; z-index: 2; left: var(--gutter); top: 50%; width: min(40%, 560px);
-  transform: translateY(calc(-50% - var(--p) * 90px)); opacity: calc(1 - var(--p) * 1.5);
+  transform: translateY(calc(-50% - var(--p) * 115svh));   /* leaves a little faster than the page */
 }
 .hero h1 { font-family: var(--serif); font-weight: 400; font-size: clamp(76px, 8vw, 138px); line-height: 1.02; letter-spacing: -.045em; margin: 0 0 18px -.04em; color: var(--cream); }
 .discipline { font-size: 13px; letter-spacing: .34em; text-transform: uppercase; margin: 0 0 38px; color: var(--sand); }
@@ -120,6 +120,7 @@ img { max-width: 100%; }
 .hero-links { display: flex; gap: 30px; align-items: center; margin-top: 38px; flex-wrap: wrap; }
 /* Everything after the hero rides above it. */
 main > :not(.hero), .site-foot { position: relative; z-index: 2; }
+main > .work { z-index: 3; }                 /* its tiles linger over the section after it */
 
 /* ---- Work --------------------------------------------------------------- */
 .work { background: var(--ground-2) var(--tex-plaster) 0 0 / 512px; padding: var(--section) var(--gutter); box-shadow: 0 -40px 80px -20px rgba(0, 0, 0, .55); }
@@ -127,7 +128,7 @@ main > :not(.hero), .site-foot { position: relative; z-index: 2; }
 
 /* Four across; the Projects tile (with the filters) and the All-projects tile sit
    among the photos. Tiles travel into place with the scroll (motion.js). */
-.project-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+.project-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .project-grid [hidden] { display: none; }
 .project-grid > * { will-change: translate; }
 .project-card, .more-projects { box-shadow: 0 34px 60px -34px rgba(0, 0, 0, .7); }   /* reads as lifted while it floats over the hero */
@@ -178,11 +179,12 @@ main > :not(.hero), .site-foot { position: relative; z-index: 2; }
 /* ---- Brass threshold between the dark floor and the stone ----------------------
    A photograph, not a drawing: a brushed brass strip rendered in Blender with the
    shadow it casts (scripts/render_brass_inlay.py). It straddles the join. */
-.brass-trim { height: 0; z-index: 3 !important; }
-.brass-trim::before, .about-ledge::before {
+.work::after, .about-ledge::before {
   content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 24px; pointer-events: none;
   background: url(assets/trim/brass-inlay.webp) 30% 0 / max(100%, 1290px) 100% no-repeat;
 }
+/* It belongs to the work section so the tiles, which outlast their section, pass over it. */
+.work::after { top: auto; bottom: -16px; z-index: 0; }
 .about-ledge { display: none; }
 
 /* ---- About + Contact ------------------------------------------------------- */
@@ -366,7 +368,7 @@ html.js .about-portrait[data-reveal].is-in { transform: none; }
   .float-nav[data-floating=true] { transform: translateX(50%) translateY(-4px); }
   .float-nav a { padding: 9px 13px; }
   .hero { min-height: 600px; }
-  .hero-copy { top: auto; bottom: max(40px, 6svh); width: auto; right: var(--gutter); transform: translateY(calc(var(--p) * -70px)); }
+  .hero-copy { top: auto; bottom: max(40px, 6svh); width: auto; right: var(--gutter); transform: translateY(calc(var(--p) * -160svh)); opacity: calc(1 - var(--p) * 1.6); }   /* it sits low on phones, so it has to outrun the tiles */
   .hero h1 { font-size: clamp(64px, 20vw, 84px); margin-bottom: 12px; text-shadow: 0 2px 24px rgba(8, 16, 10, .5); }
   .discipline { font-size: 12px; margin-bottom: 22px; }
   .intro { font-size: 19px; line-height: 1.45; }
