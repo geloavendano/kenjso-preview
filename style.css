@@ -252,9 +252,15 @@ dialog::backdrop { background: rgba(14, 15, 9, .82); -webkit-backdrop-filter: bl
   .byline { margin-bottom: 34px; }
   .about-lede, .about-body { width: auto; }
   .about-lede { font-size: 23px; }
-  /* The portrait closes the story, larger than the screen edge to edge. */
-  .about-portrait { position: relative; order: 9; display: block; right: auto; bottom: auto; width: 118%; height: auto; margin: 6px 0 -26% -6%; }
-  .about-spread { display: flex; flex-direction: column; overflow: hidden; }
+  /* Headline, then him, then his byline. Cropped below the hands by a brass ledge
+     so the photo ends on something, the way the leather band ends it on desktop. */
+  .about-spread { display: flex; flex-direction: column; overflow: hidden; padding-bottom: 60px; }
+  .about h2 { order: -1; margin-bottom: 0; }
+  .about-portrait {
+    position: relative; right: auto; bottom: auto; width: 122%; height: auto; margin: 4px 0 34px -11%;
+    aspect-ratio: 1024 / 1175; object-fit: cover; object-position: 50% 0;
+    border-bottom: 4px solid; border-image: linear-gradient(90deg, #a87a34, #e9cb86 34%, #c4954a 62%, #9a6d2c) 1;
+  }
   .contact { flex-direction: column; gap: 20px; padding: 46px 7% 40px; }
   .contact-more a:first-child { margin-right: 40%; }
   footer { flex-direction: column; gap: 8px; padding: 26px 8%; font-size: 11px; }
@@ -410,11 +416,4 @@ html.lb-open, html.lb-open body { overflow: hidden; }
     linear-gradient(180deg, #5c3f14 0%, #e6c47a 14%, #f6e0a4 27%, #c89a48 48%, #9a6c2a 68%, #d4aa5a 84%, #4a3210 100%);
   box-shadow: 0 -1px 0 rgba(10, 8, 2, .45), 0 1px 0 rgba(255, 235, 190, .2), 0 8px 16px -8px rgba(30, 20, 5, .55);
 }
-.brass-trim::after {
-  content: ""; position: absolute; inset: 0; transform: translateX(-100%);
-  background: linear-gradient(100deg, transparent 0 42%, rgba(255, 250, 230, .8) 50%, transparent 58% 100%);
-}
-.brass-trim.is-lit::after { animation: brass-glint 2.6s cubic-bezier(.3, .1, .2, 1) .15s both; }
-@keyframes brass-glint { to { transform: translateX(100%); } }
 @media (max-width: 700px) { .brass-trim { height: 7px; } }
-@media (prefers-reduced-motion: reduce) { .brass-trim.is-lit::after { animation: none; } }

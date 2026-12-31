@@ -22,9 +22,3 @@ projects();
 initProjectView();
 initNav();
 initSketches(document.querySelector('.about-spread'));
-
-// The brass trim catches the light once, as it scrolls into view.
-const trim = document.querySelector('.brass-trim');
-if (trim) new IntersectionObserver(([e], io) => {
-  if (e.isIntersecting) { trim.classList.add('is-lit'); io.disconnect(); }
-}, { threshold: 1 }).observe(trim);
