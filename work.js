@@ -1,9 +1,9 @@
 // Portfolio page: every listed project, in the client's order.
 import { loadProjects } from './projects.js?v=347cdf8115';
 import { projectCard, bindFilters } from './grid.js?v=ecbe081f9b';
-import { initProjectView } from './project-view.js?v=0321ab36ad';
+import { initProjectView } from './project-view.js?v=2e5e957521';
 import { initNav } from './nav.js?v=b1556581c0';
-import { initMotion, observeBuild } from './motion.js?v=87fe640329';
+import { initMotion, observeBuild } from './motion.js?v=af1c740e84';
 
 const grid = document.querySelector('#portfolio-grid');
 const count = document.querySelector('#count');

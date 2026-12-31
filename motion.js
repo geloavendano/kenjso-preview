@@ -90,7 +90,9 @@ export function observeReveals(scope = document, root = null) {
 //         grid, and all are home once the section fills the screen.
 //   out   The mirror image. As the next section's edge comes up, the tiles slow to a
 //         float and that section's background rises past them; then, column by
-//         column, they leave off the top faster than the page.
+//         column, they leave off the top faster than the page. A tile above the next
+//         section's headline never floats down over it: it stops just clear of the
+//         words and rides up with them. All are gone once that section fills the screen.
 //   Either way a tile never moves backwards: each path only ever goes up the screen.
 // Portfolio ("rows"): there is no section to get ahead of, so each row's tiles hang
 //   back by different amounts and catch up one after another, and run ahead in the
@@ -100,7 +102,7 @@ const FLOAT = [.28, 1, .45, .8, .3, .9];        // ahead: how far a column trave
 const WAIT = [0, .6, .25, 1, .4, .8];           // ahead: which column moves first, which last
 const DRIFT = .08;                              // floating tiles still creep up at 8% of scroll speed
 const RISE = .55;                               // in: the rise from below is over by this point
-const PART = .45, GONE = 1.05;                   // out: tiles start to leave / have all left (screens scrolled)
+const PART = .45, GONE = .95;                    // out: tiles start to leave / have all left (screens scrolled)
 const grids = new Map();
 const clamp01 = x => Math.max(0, Math.min(1, x));
 const easeOut = t => 1 - (1 - t) ** 3;
@@ -155,15 +157,39 @@ function inOffset(u, vh, g, c) {
 // i.e. still on screen after its place has gone). t is how many screens that edge has
 // risen from the bottom. start is where the last row rests when the edge first shows,
 // h its height; every row shares its column's offset, so the grid stays in one piece.
-function outOffset(t, vh, start, h, c) {
+// limit is the furthest below rest the column may be drawn (see headlineLimits).
+function outOffset(t, vh, start, h, c, limit = Infinity) {
   if (t <= 0) return 0;
   const depth = FLOAT[c % FLOAT.length] * vh * .17, x = Math.min(t, GONE);
   let moved = easeToFloat(x, vh, depth);                      // slow down, then float
   if (x > PART) {                                             // leave: off the top, staggered
-    const total = start + h + WAIT[c % WAIT.length] * vh * .3;
+    const total = start + h + 90 + WAIT[c % WAIT.length] * vh * .3;   // 90: its shadow goes with it
     moved += Math.max(0, total - easeToFloat(GONE, vh, depth)) * ((x - PART) / (GONE - PART)) ** 2;
   }
-  return vh * t - moved;
+  return softMin(vh * t - moved, limit);
+}
+
+// The smaller of two paths, rounded off where they cross so a tile doesn't jerk.
+function softMin(a, b) {
+  if (b === Infinity) return a;
+  const k = Math.min(70, b * .8), near = Math.max(0, k - Math.abs(a - b));
+  return Math.min(a, b) - (k ? near * near / (4 * k) : 0);
+}
+
+// For each column, how far below rest it can be drawn before its last tile would touch
+// the next section's headline. Columns that don't pass over the headline have no limit.
+const HEAD_GAP = 14;
+function headlineLimits(fold, grid, tiles, lefts, last) {
+  const next = fold.nextElementSibling, head = next?.querySelector('h2');
+  if (!head) return lefts.map(() => Infinity);
+  const box = grid.getBoundingClientRect(), words = head.getBoundingClientRect();
+  const below = fold.getBoundingClientRect().bottom - (box.top + last.offsetTop + last.offsetHeight);
+  const limit = Math.max(0, below + words.top - next.getBoundingClientRect().top - HEAD_GAP);
+  return lefts.map(left => {
+    const width = tiles.find(t => t.offsetLeft === left).offsetWidth;
+    const over = box.left + left < words.right && box.left + left + width > words.left;
+    return over ? limit : Infinity;
+  });
 }
 
 // rows: the offset of a tile whose resting place has its top edge at `top` on screen.
@@ -190,13 +216,14 @@ function build() {
     const edges = fold?.getBoundingClientRect();
     if (fold ? edges.top > vh + 200 || edges.bottom < -vh * .35 : box.bottom < -far || box.top > vh + far) continue;
     const tiles = standing(grid), lefts = columns(tiles), last = lowest(tiles);
+    const limits = fold && tiles.length ? headlineLimits(fold, grid, tiles, lefts, last) : [];
     for (const t of tiles) {
       const col = lefts.indexOf(t.offsetLeft);
       let y;
       if (fold) {
         const lastTop = box.top + last.offsetTop;             // where the last row rests now
         y = inOffset(clamp01(edges.top / vh), vh, box.top - edges.top, col)
-          + outOffset(1 - edges.bottom / vh, vh, vh - (edges.bottom - lastTop), last.offsetHeight, col);
+          + outOffset(1 - edges.bottom / vh, vh, vh - (edges.bottom - lastTop), last.offsetHeight, col, limits[col]);
       } else y = rowOffset(box.top + t.offsetTop, t.offsetHeight, vh, far, col);
       t.style.translate = Math.abs(y) < .5 ? '' : `0 ${y.toFixed(1)}px`;
     }
@@ -228,9 +255,10 @@ function compose() {
       const g = grid.getBoundingClientRect().top - fold.getBoundingClientRect().top;
       const start = vh - (H - g - last.offsetTop), h = last.offsetHeight;
       const timeline = new ViewTimeline({ subject: fold, axis: 'block' });
+      const limits = headlineLimits(fold, grid, tiles, lefts, last);
       const points = [...steps(0, vh, 60), ...steps(H, total, 60)];
       const keys = lefts.map((_, col) => frames(points, total, s =>
-        inOffset(clamp01(1 - s / vh), vh, g, col) + outOffset((s - H) / vh, vh, start, h, col)));
+        inOffset(clamp01(1 - s / vh), vh, g, col) + outOffset((s - H) / vh, vh, start, h, col, limits[col])));
       tiles.forEach(t => link(t, timeline, keys[lefts.indexOf(t.offsetLeft)]));
     } else {
       // one timeline per tile: it is its own subject (its layout box, not where it is drawn)
