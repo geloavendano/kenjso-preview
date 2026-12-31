@@ -118,6 +118,24 @@ img { max-width: 100%; }
 .discipline { font-size: 13px; letter-spacing: .34em; text-transform: uppercase; margin: 0 0 38px; color: var(--sand); }
 .intro { font-family: var(--serif); font-size: clamp(20px, 1.6vw, 25px); line-height: 1.5; color: #dccbab; margin: 0; max-width: 21em; text-wrap: pretty; }
 .hero-links { display: flex; gap: 30px; align-items: center; margin-top: 38px; flex-wrap: wrap; }
+/* Where the browser can tie an animation to the scroll itself, the hero's exit runs
+   there, in step with the page, and --p stays 0. Otherwise motion.js sets --p. */
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .hero::after, .hero .sweep-art, .hero .sweep-scrim, .hero-copy {
+      animation: linear both; animation-timeline: scroll(root block); animation-range: 0px max(100svh, 620px);
+    }
+    .hero::after { animation-name: hero-dim; }
+    .hero .sweep-art, .hero .sweep-scrim { animation-name: hero-room; }
+    .hero-copy { animation-name: hero-copy; }
+    @media (max-width: 700px) { .hero-copy { animation-name: hero-copy-low; } }
+  }
+}
+@keyframes hero-dim { from { opacity: 0; } to { opacity: .62; } }
+@keyframes hero-room { to { transform: translateY(-30svh); } }
+@keyframes hero-copy { from { transform: translateY(-50%); } to { transform: translateY(calc(-50% - 115svh)); } }
+@keyframes hero-copy-low { from { transform: none; opacity: 1; } 62.5% { opacity: 0; } to { transform: translateY(-160svh); opacity: 0; } }
+
 /* Everything after the hero rides above it. */
 main > :not(.hero), .site-foot { position: relative; z-index: 2; }
 main > .work { z-index: 3; }                 /* its tiles linger over the section after it */

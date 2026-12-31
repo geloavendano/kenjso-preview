@@ -106,10 +106,26 @@ const clamp01 = x => Math.max(0, Math.min(1, x));
 const easeOut = t => 1 - (1 - t) ** 3;
 const easeIn = t => t * t;
 
+// Who moves the tiles. The page scrolls on the browser's own thread; a script that
+// repositions tiles hears about it a frame late, so a tile meant to hold still shakes
+// by one frame of scroll. Where the browser can tie an animation to the scroll itself
+// (a view timeline) the paths below are handed over as keyframes and it keeps the two
+// in step. Elsewhere the script sets each frame as before.
+const threaded = typeof ViewTimeline === 'function' && CSS.supports('animation-timeline: view()');
+const running = new Map();                      // tile -> its scroll-linked animation
+let composing = false;
+function recompose() {
+  if (composing) return;
+  composing = true; requestAnimationFrame(() => { composing = false; compose(); });
+}
+const sizes = threaded ? new ResizeObserver(recompose) : null;
+
 // ahead: true on a grid whose section slides up over the one before it.
 export function observeBuild(grid, { ahead = false } = {}) {
   if (reduced.matches || !grid) return;
-  grids.set(grid, ahead ? grid.closest('section') : null); schedule();
+  const fold = ahead ? grid.closest('section') : null;
+  grids.set(grid, fold);
+  if (threaded) { sizes.observe(grid); if (fold) sizes.observe(fold); recompose(); } else schedule();
 }
 
 // A tile easing between the page's speed and a near-still float: how far it has
@@ -150,16 +166,30 @@ function outOffset(t, vh, start, h, c) {
   return vh * t - moved;
 }
 
+// rows: the offset of a tile whose resting place has its top edge at `top` on screen.
+function rowOffset(top, h, vh, far, c) {
+  const lag = LAG[c % LAG.length], bottom = top + h;
+  // 0 as its top reaches the bottom edge, 1 once it is half-way up the screen
+  const arrive = clamp01(((vh - top) / (vh * .5) - lag * .4) / .6);
+  // leaving starts while the tile is still whole (its bottom just above mid-screen);
+  // never further than its own height, so a short tile can't run into the headline
+  const leave = clamp01(((vh * .46 - bottom) / (vh * .46) - lag * .35) / .65);
+  return (1 - easeOut(arrive)) * far - easeIn(leave) * Math.min(far * .8, h * .9);
+}
+const farFor = vh => Math.min(vh * .42, 340);       // rows: how far below its place a tile starts
+const standing = grid => [...grid.children].filter(t => !t.hidden && t.dataset.leaving === undefined);
+const columns = tiles => [...new Set(tiles.map(t => t.offsetLeft))].sort((a, b) => a - b);
+const lowest = tiles => tiles.reduce((a, t) => (!a || t.offsetTop > a.offsetTop ? t : a), null);
+
+// Script path: set every tile's offset for the current scroll position.
 function build() {
-  const vh = innerHeight;
-  const far = Math.min(vh * .42, 340);              // rows: how far below its place a tile starts
+  if (threaded) return;
+  const vh = innerHeight, far = farFor(vh);
   for (const [grid, fold] of grids) {
     const box = grid.getBoundingClientRect();
     const edges = fold?.getBoundingClientRect();
     if (fold ? edges.top > vh + 200 || edges.bottom < -vh * .35 : box.bottom < -far || box.top > vh + far) continue;
-    const tiles = [...grid.children].filter(t => !t.hidden && t.dataset.leaving === undefined);
-    const lefts = [...new Set(tiles.map(t => t.offsetLeft))].sort((a, b) => a - b);
-    const last = tiles.reduce((a, t) => (!a || t.offsetTop > a.offsetTop ? t : a), null);
+    const tiles = standing(grid), lefts = columns(tiles), last = lowest(tiles);
     for (const t of tiles) {
       const col = lefts.indexOf(t.offsetLeft);
       let y;
@@ -167,17 +197,48 @@ function build() {
         const lastTop = box.top + last.offsetTop;             // where the last row rests now
         y = inOffset(clamp01(edges.top / vh), vh, box.top - edges.top, col)
           + outOffset(1 - edges.bottom / vh, vh, vh - (edges.bottom - lastTop), last.offsetHeight, col);
-      } else {
-        const top = box.top + t.offsetTop, bottom = top + t.offsetHeight;   // its resting place on screen
-        const lag = LAG[col % LAG.length];
-        // 0 as its top reaches the bottom edge, 1 once it is half-way up the screen
-        const arrive = clamp01(((vh - top) / (vh * .5) - lag * .4) / .6);
-        // leaving starts while the tile is still whole (its bottom just above mid-screen);
-        // never further than its own height, so a short tile can't run into the headline
-        const leave = clamp01(((vh * .46 - bottom) / (vh * .46) - lag * .35) / .65);
-        y = (1 - easeOut(arrive)) * far - easeIn(leave) * Math.min(far * .8, t.offsetHeight * .9);
-      }
+      } else y = rowOffset(box.top + t.offsetTop, t.offsetHeight, vh, far, col);
       t.style.translate = Math.abs(y) < .5 ? '' : `0 ${y.toFixed(1)}px`;
+    }
+  }
+}
+
+// Scroll-linked path: the same offsets, sampled along the scroll and given to the
+// browser as keyframes on a view timeline. s counts pixels scrolled since the
+// timeline's subject first touched the bottom of the screen; the timeline runs until
+// the subject has left the top, `total` pixels later. Rebuilt whenever sizes change.
+const steps = (from, to, n) => Array.from({ length: n + 1 }, (_, i) => from + (to - from) * i / n);
+function frames(points, total, yAt) {
+  return [...new Set(points.map(s => Math.max(0, Math.min(total, s))))].sort((a, b) => a - b)
+    .map(s => ({ offset: s / total, translate: `0 ${yAt(s).toFixed(2)}px` }));
+}
+function compose() {
+  for (const a of running.values()) a.cancel();
+  running.clear();
+  const vh = innerHeight, far = farFor(vh);
+  for (const [grid, fold] of grids) {
+    const tiles = standing(grid), lefts = columns(tiles);
+    if (!tiles.length) continue;
+    tiles.forEach(t => { t.style.translate = ''; });
+    const link = (t, timeline, keys) => { const a = t.animate(keys, { timeline, fill: 'both' }); a.id = 'build'; running.set(t, a); };
+    if (fold) {
+      // one timeline for the section: its top crosses the screen during the first vh
+      // pixels (in), its bottom during the last vh (out)
+      const H = fold.offsetHeight, total = H + vh, last = lowest(tiles);
+      const g = grid.getBoundingClientRect().top - fold.getBoundingClientRect().top;
+      const start = vh - (H - g - last.offsetTop), h = last.offsetHeight;
+      const timeline = new ViewTimeline({ subject: fold, axis: 'block' });
+      const points = [...steps(0, vh, 60), ...steps(H, total, 60)];
+      const keys = lefts.map((_, col) => frames(points, total, s =>
+        inOffset(clamp01(1 - s / vh), vh, g, col) + outOffset((s - H) / vh, vh, start, h, col)));
+      tiles.forEach(t => link(t, timeline, keys[lefts.indexOf(t.offsetLeft)]));
+    } else {
+      // one timeline per tile: it is its own subject (its layout box, not where it is drawn)
+      for (const t of tiles) {
+        const h = t.offsetHeight, total = h + vh, col = lefts.indexOf(t.offsetLeft);
+        link(t, new ViewTimeline({ subject: t, axis: 'block' }),
+          frames(steps(0, total, 48), total, s => rowOffset(vh - s, h, vh, far, col)));
+      }
     }
   }
 }
@@ -185,10 +246,14 @@ function build() {
 // ---- Pinned hero --------------------------------------------------------------------
 const hero = document.querySelector('.hero');
 let covered = false;
+const cssScroll = CSS.supports('animation-timeline: scroll()');
 function heroProgress() {
   if (!hero) return;
-  const p = reduced.matches ? 0 : Math.max(0, Math.min(1, scrollY / hero.offsetHeight));
-  hero.style.setProperty('--p', p.toFixed(3));
+  // --p drives the hero's exit only where CSS can't follow the scroll itself (see style.css)
+  if (!cssScroll) {
+    const p = reduced.matches ? 0 : Math.max(0, Math.min(1, scrollY / hero.offsetHeight));
+    hero.style.setProperty('--p', p.toFixed(3));
+  }
   const now = scrollY >= hero.offsetHeight - 2;
   if (now !== covered) { covered = now; dispatchEvent(new CustomEvent('hero:covered', { detail: covered })); }
 }
@@ -226,9 +291,7 @@ export function initMotion() {
   // Headlines are measured into lines, so wait for the real fonts.
   (document.fonts?.ready ?? Promise.resolve()).then(() => observeReveals());
   addEventListener('scroll', schedule, { passive: true });
-  addEventListener('resize', schedule);
-  addEventListener('grid:changed', schedule);
-  addEventListener('load', schedule);
+  for (const e of ['resize', 'grid:changed', 'load']) addEventListener(e, () => { schedule(); if (threaded) recompose(); });
   heroProgress();
   initPointer();
 }
