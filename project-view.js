@@ -3,7 +3,7 @@
 // shareable link, the back button closes it, and links between projects work.
 import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=347cdf8115';
 import { openLightbox } from './lightbox.js?v=724087b96f';
-import { observeReveals } from './motion.js?v=89b5f7909e';
+import { observeReveals } from './motion.js?v=be4e5f4a38';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let view, scroller, lastFocus = null, current = null;

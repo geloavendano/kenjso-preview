@@ -81,38 +81,81 @@ export function observeReveals(scope = document, root = null) {
 }
 
 // ---- Grid build ---------------------------------------------------------------------
-// Each tile's place in the grid is fixed; only where it is *drawn* moves. As a row
-// comes up from the bottom of the screen its tiles hang back by different amounts
-// and catch up one after another, so the row assembles. Through the middle of the
-// screen the grid is whole. Near the top the tiles run ahead in the same order, so
-// the row comes apart the way it came together.
-const LAG = [0, .62, .28, .9, .45, .75];        // per column: who arrives first, who last
-const grids = new Set();
+// Each tile's place in the grid is fixed; only where it is *drawn* moves.
+//
+//   ahead   (home) The tiles come up faster than the page, overtake the edge of
+//           their own section and float over the hero at different heights while
+//           the background and the headline rise behind them. Column by column
+//           they lock into the grid, and all are home once the section fills the
+//           screen. They never move backwards: each path only ever goes up.
+//   rows    (portfolio) There is no section to get ahead of, so each row's tiles
+//           hang back by different amounts and catch up one after another.
+//   leave   (both) Near the top the tiles run ahead in the same column order, so
+//           the grid comes apart the way it came together.
+const LAG = [0, .62, .28, .9, .45, .75];        // rows + leave: which column goes first, which last
+const FLOAT = [.28, 1, .45, .8, .3, .9];        // ahead: how low a column floats (0 high, 1 low)
+const WAIT = [0, .6, .25, 1, .4, .8];           // ahead: which column comes up first, which last
+const DRIFT = .08;                              // floating tiles still creep up at 8% of scroll speed
+const RISE = .55;                               // the rise from below is over by this point
+const grids = new Map();
 const clamp01 = x => Math.max(0, Math.min(1, x));
 const easeOut = t => 1 - (1 - t) ** 3;
 const easeIn = t => t * t;
 
-export function observeBuild(grid) {
+// ahead: true on a grid whose section slides up over the one before it.
+export function observeBuild(grid, { ahead = false } = {}) {
   if (reduced.matches || !grid) return;
-  grids.add(grid); schedule();
+  grids.set(grid, ahead ? grid.closest('section') : null); schedule();
 }
+
+// How far from its resting place a tile in column c is drawn (negative = above it).
+// u is the section's top edge as a fraction of the screen: 1 at the bottom, 0 at the
+// top. g is how far below that edge the grid starts. Worked out as the tile's place
+// on screen, D, in three joined pieces, then turned into an offset from rest:
+//   rise    from just below the screen to its floating height, faster than the page
+//   float   nearly still, while the section's edge and the headline pass it
+//   lock    picks the page's speed back up and meets its resting place at u = 0
+function aheadOffset(u, vh, g, c) {
+  const room = vh - g;
+  if (room < 140) return 0;                                   // no space to float in
+  const depth = FLOAT[c % FLOAT.length] * Math.min(vh * .17, room * .4);
+  const lock = 2 * depth / (vh * (1 + DRIFT));                // where float hands over to lock
+  let D;
+  if (u <= lock) D = g + vh * (u - (1 - DRIFT) * u * u / (2 * lock));
+  else {
+    D = g + depth + DRIFT * vh * (u - lock);
+    if (u > RISE) {
+      const floatAtStart = g + depth + DRIFT * vh * (1 - lock);
+      const from = vh + WAIT[c % WAIT.length] * vh * .3;      // staggered start, below the screen
+      D += (from - floatAtStart) * ((u - RISE) / (1 - RISE)) ** 2;
+    }
+  }
+  return D - (u * vh + g);
+}
+
 function build() {
   const vh = innerHeight;
-  const far = Math.min(vh * .42, 340);              // how far below its place a tile starts
-  for (const grid of grids) {
+  const far = Math.min(vh * .42, 340);              // rows: how far below its place a tile starts
+  for (const [grid, fold] of grids) {
     const box = grid.getBoundingClientRect();
-    if (box.bottom < -far || box.top > vh + far) continue;
+    const edge = fold ? fold.getBoundingClientRect().top : 0;
+    if (box.bottom < -far || (fold ? edge > vh + 200 : box.top > vh + far)) continue;
     const tiles = [...grid.children].filter(t => !t.hidden && t.dataset.leaving === undefined);
     const lefts = [...new Set(tiles.map(t => t.offsetLeft))].sort((a, b) => a - b);
     for (const t of tiles) {
       const top = box.top + t.offsetTop, bottom = top + t.offsetHeight;     // its resting place on screen
-      const lag = LAG[lefts.indexOf(t.offsetLeft) % LAG.length];
-      // arriving: 0 as its top reaches the bottom edge, 1 once it is half-way up the screen
-      const arrive = clamp01(((vh - top) / (vh * .5) - lag * .4) / .6);
-      // leaving: starts while the tile is still whole (its bottom just above mid-screen)
+      const col = lefts.indexOf(t.offsetLeft), lag = LAG[col % LAG.length];
+      let y;
+      if (fold) y = aheadOffset(clamp01(edge / vh), vh, box.top - edge, col);
+      else {
+        // 0 as its top reaches the bottom edge, 1 once it is half-way up the screen
+        const arrive = clamp01(((vh - top) / (vh * .5) - lag * .4) / .6);
+        y = (1 - easeOut(arrive)) * far;
+      }
+      // leaving: starts while the tile is still whole (its bottom just above mid-screen);
+      // never further than its own height, so a short tile can't run into the headline
       const leave = clamp01(((vh * .46 - bottom) / (vh * .46) - lag * .35) / .65);
-      // never further than the tile's own height, so a short tile can't run into the headline
-      const y = (1 - easeOut(arrive)) * far - easeIn(leave) * Math.min(far * .8, t.offsetHeight * .9);
+      y -= easeIn(leave) * Math.min(far * .8, t.offsetHeight * .9);
       t.style.translate = Math.abs(y) < .5 ? '' : `0 ${y.toFixed(1)}px`;
     }
   }

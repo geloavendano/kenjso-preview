@@ -130,6 +130,7 @@ main > :not(.hero), .site-foot { position: relative; z-index: 2; }
 .project-grid { position: relative; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
 .project-grid [hidden] { display: none; }
 .project-grid > * { will-change: translate; }
+.project-card, .more-projects { box-shadow: 0 34px 60px -34px rgba(0, 0, 0, .7); }   /* reads as lifted while it floats over the hero */
 .project-index {
   grid-column: 3; grid-row: 2;
   display: flex; flex-direction: column; justify-content: center; padding: 30px 11%;
