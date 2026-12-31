@@ -1,9 +1,9 @@
 // Home page.
-import { loadProjects } from './projects.js?v=6177aabf41';
-import { projectCard, bindFilters } from './grid.js?v=714c1d8381';
-import { initProjectView } from './project-view.js?v=36de6c18db';
+import { loadProjects } from './projects.js?v=7dcc82f1b3';
+import { projectCard, bindFilters } from './grid.js?v=b2334d2f18';
+import { initProjectView } from './project-view.js?v=7ea16ef357';
 import { initNav } from './nav.js?v=b1556581c0';
-import { initSketches } from './sketches.js?v=efa8682b7b';
+import { initSketches } from './sketches.js?v=eaee220d31';
 
 const grid = document.querySelector('#project-grid');
 
@@ -21,7 +21,7 @@ async function projects() {
 projects();
 initProjectView();
 initNav();
-initSketches(document.querySelector('#about'));
+initSketches(document.querySelector('.about-spread'));
 
 // The brass trim catches the light once, as it scrolls into view.
 const trim = document.querySelector('.brass-trim');

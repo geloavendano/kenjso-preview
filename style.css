@@ -151,32 +151,48 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .project-grid [hidden] { display: none; }
 
 /* ---- About + Contact ------------------------------------------------------- */
-/* On travertine: ink text, bronze accents, and the sketches drawn in cognac. */
-.about { --sketch-ink: rgba(168, 96, 48, .5); --rule-dark: rgba(34, 36, 26, .18); position: relative; overflow: hidden; padding: 130px 8% 0 10%; display: grid; grid-template-columns: 1.05fr .8fr; gap: 8%; align-items: end; isolation: isolate; }
-.sketch-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
-.about-copy { position: relative; align-self: center; padding-bottom: 130px; }
-.about h2 { font-family: var(--serif); font-weight: 400; font-size: clamp(38px, 3.8vw, 60px); margin: 0 0 34px; line-height: 1.12; }
-.about .eyebrow { color: var(--bronze); }
-.about-copy > p:not(.eyebrow) { max-width: 520px; font-size: 18px; line-height: 1.75; color: #3a3a2c; letter-spacing: .01em; font-weight: 400; }
-.about .text-link:hover { color: var(--cognac-deep); }
-/* Contact sits on a cognac leather card, so the sketches behind never cross the details. */
-.contact {
-  position: relative; margin-top: 56px; padding: 38px 42px 36px; max-width: 560px; border-radius: 3px; scroll-margin-top: 120px;
-  box-shadow: inset 0 0 0 1px rgba(255, 225, 190, .14), inset 0 1px 0 rgba(255, 235, 210, .12), 0 30px 60px -34px rgba(60, 30, 10, .65);
+/* An editorial spread. One big headline leads; the portrait shares its wall: the
+   photo's own studio wall was removed but the shadow he cast on it was kept, so it
+   falls on this stone (scripts/prepare_portrait.py). The leather band he stands
+   behind carries the contact details and hides where the photo ends. */
+.about { position: relative; overflow: hidden; color: var(--ink); background: #dfd2bc url(assets/textures/stone-honed.webp) 0 0 / 1024px; }
+.about-spread {
+  --sketch-ink: rgba(160, 92, 48, .5);
+  position: relative; isolation: isolate; min-height: min(74vw, 1180px);
+  padding: clamp(84px, 8.4vw, 150px) 0 clamp(80px, 8vw, 140px) 8%;
 }
-.about .contact .eyebrow { margin-bottom: 14px; color: rgba(245, 226, 200, .78); }
-.email { display: inline-block; font-family: var(--serif); font-size: clamp(26px, 2.6vw, 38px); color: #fbf1e2; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s var(--ease-out), color .3s; overflow-wrap: anywhere; }
-.email:hover { background-size: 100% 1px; color: #fff8ee; }
-.phone { display: block; margin-top: 12px; font-size: 17px; letter-spacing: .04em; color: rgba(250, 236, 216, .88); }
-.socials { display: flex; gap: 28px; font-size: 15px; letter-spacing: var(--sans-track); margin-top: 26px; padding-top: 20px; border-top: 1px solid rgba(255, 230, 200, .22); color: rgba(250, 236, 216, .88); }
-.socials a:hover, .phone:hover { color: #fff8ee; }
-/* The portrait is cut out of its studio backdrop, so he stands on the travertine
-   itself, anchored to the section's bottom edge, lit from the right like the original. */
-.portrait { margin: 0; justify-self: center; width: 100%; max-width: 470px; position: relative; display: flex; flex-direction: column; align-items: center; }
-.portrait img { display: block; width: 100%; height: auto; filter: drop-shadow(-22px 14px 26px rgba(70, 48, 24, .28)); }
-.portrait figcaption { position: relative; z-index: 1; text-align: center; margin-bottom: 28px; color: #4e4030; text-shadow: 0 0 6px #dccdb1, 0 0 14px #dccdb1, 0 0 22px #dccdb1; }   /* halo clears the sketch lines behind; mixed case: "IDr." */
-.portrait figcaption strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 24px; color: var(--ink); }
-.portrait figcaption span { display: block; margin-top: 6px; font-size: 12.5px; letter-spacing: .22em; text-transform: uppercase; color: #6b5236; }
+.sketch-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; pointer-events: none; }
+.about-portrait {
+  position: absolute; z-index: -1; right: -1.5%; bottom: -2px; width: auto; height: min(97%, 78vw); max-width: none;
+  pointer-events: none; user-select: none;
+}
+.about h2 {
+  font-family: var(--serif); font-weight: 400; font-size: clamp(56px, 8.3vw, 142px); line-height: .98; letter-spacing: -.035em;
+  margin: 0 0 clamp(30px, 3vw, 50px) -.04em; max-width: 6.9em;
+}
+.byline { margin: 0 0 clamp(34px, 3.4vw, 56px); font-size: 17px; line-height: 1.5; color: #57482f; }
+.byline strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 26px; line-height: 1.3; color: var(--ink); }
+.about-lede { font-family: var(--serif); font-size: clamp(22px, 1.95vw, 32px); line-height: 1.42; margin: 0 0 clamp(28px, 2.4vw, 40px); width: min(42vw, 21.5em); text-wrap: pretty; }
+.about-body { display: grid; grid-template-columns: 1.3fr 1fr; gap: 0 34px; width: min(43vw, 720px); font-size: 17px; line-height: 1.6; color: #3b3829; }
+.about-body p { margin: 0; }
+
+.contact {
+  position: relative; z-index: 1; scroll-margin-top: 45vh; padding: clamp(48px, 5.2vw, 88px) 8% clamp(46px, 5vw, 84px);
+  display: flex; align-items: baseline; justify-content: space-between; gap: 30px 60px; flex-wrap: wrap; color: #f8ead6;
+  background: #7d4727 url(assets/textures/leather-saddle.webp) 0 0 / 700px;
+  box-shadow: 0 -10px 28px -8px rgba(50, 28, 10, .42), inset 0 1px 0 rgba(255, 222, 184, .28), inset 0 9px 14px -10px rgba(255, 214, 170, .35);
+}
+/* Saddle stitch along the top edge */
+.contact::before {
+  content: ""; position: absolute; left: 0; right: 0; top: 13px; height: 2px;
+  background: repeating-linear-gradient(90deg, rgba(240, 208, 164, .62) 0 11px, transparent 11px 17px);
+  filter: drop-shadow(0 1px 0 rgba(50, 24, 8, .55));
+}
+.email { font-family: var(--serif); font-size: clamp(29px, 4.7vw, 80px); line-height: 1.1; letter-spacing: -.02em; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .6s var(--ease-out); }
+.email:hover { background-size: 100% 1px; }
+.contact-more { display: flex; flex-wrap: wrap; gap: 10px 34px; font-size: 18px; }
+.contact-more a { padding: 4px 0; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .45s var(--ease-out); }
+.contact-more a:hover { background-size: 100% 1px; }
 
 footer { padding: 30px 5%; display: flex; justify-content: space-between; gap: 30px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; }
 
@@ -200,8 +216,11 @@ dialog::backdrop { background: rgba(14, 15, 9, .82); -webkit-backdrop-filter: bl
   .project-grid { gap: 12px; }
   .project-index { padding: 18px 8%; }
   .project-index h2 { font-size: 30px; }
-  .about { padding: 100px 5% 0 7%; gap: 5%; }
-  .about-copy { padding-bottom: 100px; }
+  .about-spread { min-height: 0; padding-left: 6%; }
+  .contact { padding-left: 6%; padding-right: 6%; }
+  .about-portrait { right: -9%; height: auto; width: 62%; }
+  .about-lede { width: 46vw; }
+  .about-body { grid-template-columns: 1fr; gap: 1em; width: 40vw; }
 }
 @media (max-width: 700px) {
   .float-nav { top: 14px; right: 50%; transform: translateX(50%); font-size: 14px; }
@@ -228,13 +247,16 @@ dialog::backdrop { background: rgba(14, 15, 9, .82); -webkit-backdrop-filter: bl
   .project-caption strong { font-size: 16px; }
   .project-caption span { font-size: 10px; }
   .more-projects { font-size: 24px; min-height: 0; aspect-ratio: 1 / 1.06; }
-  .about { padding: 80px 8% 0; grid-template-columns: 1fr; gap: 0; }
-  .about-copy { padding-bottom: 64px; }
-  .about h2 { font-size: 40px; }
-  .about-copy > p:not(.eyebrow) { font-size: 17px; }
-  .portrait { max-width: 330px; }
-  .email { font-size: 26px; }
-  .contact { padding: 30px 26px 28px; margin-top: 44px; }
+  .about-spread { padding: 76px 7% 0; }
+  .about h2 { font-size: clamp(50px, 16.4vw, 84px); }
+  .byline { margin-bottom: 34px; }
+  .about-lede, .about-body { width: auto; }
+  .about-lede { font-size: 23px; }
+  /* The portrait closes the story, larger than the screen edge to edge. */
+  .about-portrait { position: relative; order: 9; display: block; right: auto; bottom: auto; width: 118%; height: auto; margin: 6px 0 -26% -6%; }
+  .about-spread { display: flex; flex-direction: column; overflow: hidden; }
+  .contact { flex-direction: column; gap: 20px; padding: 46px 7% 40px; }
+  .contact-more a:first-child { margin-right: 40%; }
   footer { flex-direction: column; gap: 8px; padding: 26px 8%; font-size: 11px; }
   .dialog-content { padding: 44px 24px; }
   .dialog-content h2 { font-size: 30px; }

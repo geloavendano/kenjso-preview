@@ -27,7 +27,7 @@ function makeSheet(plan, w, h, corner, variant) {
   const scale = size / (plan.width * (0.55 + 0.1 * (variant % 3)));   // show ~half the plan, zoomed
   // Pick the plan crop: alternate between the grooming wing and the retail front.
   const focus = [[0.28, 0.32], [0.3, 0.78], [0.62, 0.5]][variant % 3].map((f, i) => f * (i ? plan.height : plan.width));
-  const anchor = corner === 'tr' ? [w - size * 0.3, size * 0.24] : [size * 0.2, h - size * 0.2];
+  const anchor = corner === 'tr' ? [w - size * 0.3, size * 0.24] : [size * 0.02, h - size * 0.1];
   const c = Math.cos(angle), s = Math.sin(angle);
   const toScreen = (x, y) => {
     const dx = (x - focus[0]) * scale, dy = (y - focus[1]) * scale;
@@ -52,7 +52,12 @@ function makeSheet(plan, w, h, corner, variant) {
     const jittered = pts.map(([x, y]) => [x + (r() - .5) * wob, y + (r() - .5) * wob]);
     let len = 0; for (let i = 1; i < jittered.length; i++) len += Math.hypot(jittered[i][0] - jittered[i - 1][0], jittered[i][1] - jittered[i - 1][1]);
     const d0 = Math.hypot(jittered[0][0] - (corner === 'tr' ? w : 0), jittered[0][1] - (corner === 'tr' ? 0 : h));
-    strokes.push({ pts: jittered, len, order: d0 + r() * 120, twice: r() < 0.22, width: 0.7 + r() * 0.6 });
+    if (len < 18) return;                                        // specks read as dirt, not drawing
+    // Strongest in the corner, dissolving towards the text and the portrait.
+    const mid = jittered[jittered.length >> 1];
+    const far = Math.hypot(mid[0] - (corner === 'tr' ? w : 0), mid[1] - (corner === 'tr' ? 0 : h));
+    const alpha = Math.max(.12, 1 - far / (size * 1.05));
+    strokes.push({ pts: jittered, len, alpha, order: d0 + r() * 120, twice: r() < 0.22, width: 0.6 + r() * 0.5 });
   });
   strokes.sort((a, b) => a.order - b.order);
   const total = strokes.reduce((t, s) => t + s.len * (s.twice ? 2 : 1), 0);
@@ -77,7 +82,7 @@ function strokeRange(ctx, st, a, b) {
     walked += seg;
     if (walked >= b) break;
   }
-  ctx.lineWidth = st.width; ctx.stroke();
+  ctx.globalAlpha = st.alpha; ctx.lineWidth = st.width; ctx.stroke();
 }
 
 export async function initSketches(section) {

@@ -1,7 +1,7 @@
 // Portfolio page: every project, tiled.
-import { loadProjects } from './projects.js?v=6177aabf41';
-import { projectCard, bindFilters } from './grid.js?v=714c1d8381';
-import { initProjectView } from './project-view.js?v=36de6c18db';
+import { loadProjects } from './projects.js?v=7dcc82f1b3';
+import { projectCard, bindFilters } from './grid.js?v=b2334d2f18';
+import { initProjectView } from './project-view.js?v=7ea16ef357';
 import { initNav } from './nav.js?v=b1556581c0';
 
 const grid = document.querySelector('#portfolio-grid');
