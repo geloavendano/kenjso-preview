@@ -1,7 +1,8 @@
 // Full-screen media viewer for a project's photos (and videos, if any are added).
 //
-//   openLightbox(items, index, { title, returnFocus })
+//   openLightbox(items, index, { title, notes, returnFocus })
 //     items: array of media URLs (images, or .mp4/.webm/.mov videos)
+//     notes: optional word per item, shown beside the title (e.g. 'Before')
 //
 // One large item at a time, a scrollable strip of thumbnails underneath.
 // Arrow keys / swipe / thumbnails move between items; Esc, Close or the
@@ -13,7 +14,7 @@ const isVideo = src => /\.(mp4|webm|mov)(\?|$)/i.test(src);
 // The image host can serve a small version for thumbnails; local files are used as they are.
 const thumbOf = src => src.replace(/w_\d+,h_\d+/, 'w_240,h_240');
 
-let box, stage, strip, counter, titleEl, items = [], index = 0, returnFocus = null, pushed = false;
+let box, stage, strip, counter, titleEl, title = '', notes = [], items = [], index = 0, returnFocus = null, pushed = false;
 
 function el(tag, attrs = {}, ...kids) {
   const n = Object.assign(document.createElement(tag), attrs);
@@ -70,6 +71,7 @@ function go(i) {
   if (!items.length) return;
   index = (i + items.length) % items.length;
   const src = items[index];
+  titleEl.textContent = notes[index] ? `${title} (${notes[index].toLowerCase()})` : title;
   const item = media(src, `${titleEl.textContent} — photo ${index + 1}`);
   stage.querySelectorAll('video').forEach(v => v.pause());
   stage.replaceChildren(item);
@@ -82,10 +84,10 @@ function go(i) {
   [index + 1, index - 1].forEach(k => { const s = items[(k + items.length) % items.length]; if (!isVideo(s)) new Image().src = s; });
 }
 
-export function openLightbox(list, start = 0, { title = '', returnFocus: rf = null } = {}) {
+export function openLightbox(list, start = 0, { title: name = '', notes: words = [], returnFocus: rf = null } = {}) {
   if (!list.length) return;
   if (!box) build();
-  items = list; returnFocus = rf; titleEl.textContent = title;
+  items = list; returnFocus = rf; title = name; notes = words;
   strip.replaceChildren(...items.map((src, k) => {
     const t = el('button', { className: 'lb-thumb', type: 'button', role: 'option' }, media(src, '', { thumb: true }));
     t.setAttribute('aria-label', `Photo ${k + 1}`);

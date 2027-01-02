@@ -403,9 +403,7 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/amore-portofino/cover.webp",
@@ -490,9 +488,7 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/teoville-west/cover.webp",
@@ -610,9 +606,7 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/8e-east-gallery-place/cover.webp",
@@ -679,8 +673,7 @@
    "size": null,
    "tagline": null,
    "body": [
-    "The living, dining, kitchen, furnished bedroom and exterior views are renders from the design model.",
-    "Write-up to follow."
+    "The living, dining, kitchen, furnished bedroom and exterior views are renders from the design model."
    ],
    "press": [],
    "placeholder": true,
@@ -751,9 +744,7 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/32mn-one-uptown-residence/cover.webp",
@@ -819,9 +810,7 @@
    "category": "commercial",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/alabang-west-clubhouse/cover.webp",
@@ -863,9 +852,7 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/10b-las-vegas/cover.webp",
@@ -951,16 +938,17 @@
    "category": "residential",
    "size": null,
    "tagline": null,
-   "body": [
-    "Write-up to follow."
-   ],
+   "body": [],
    "press": [],
    "placeholder": true,
    "cover": "./assets/projects/bellevue/cover.webp",
    "images": [
     "./assets/projects/bellevue/01-bathroom-vanity.webp",
     "./assets/projects/bellevue/02-bathroom.webp",
-    "./assets/projects/bellevue/03-bathroom-shower.webp"
+    "./assets/projects/bellevue/03-bathroom-shower.webp",
+    "./assets/projects/bellevue/04-before-shower.webp",
+    "./assets/projects/bellevue/05-before-vanity.webp",
+    "./assets/projects/bellevue/06-before-strip-out.webp"
    ],
    "frames": [
     {
@@ -972,6 +960,18 @@
     },
     {
      "shape": "half"
+    },
+    {
+     "shape": "third",
+     "note": "Before"
+    },
+    {
+     "shape": "third",
+     "note": "Before"
+    },
+    {
+     "shape": "third",
+     "note": "Before"
     }
    ],
    "featured": false,

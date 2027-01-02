@@ -1,8 +1,8 @@
 // Full-screen project view. Not a separate page: it opens over whichever page
 // you are on, driven by the URL hash (#project/<slug>), so every project has a
 // shareable link, the back button closes it, and links between projects work.
-import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=cb73ec66dd';
-import { openLightbox } from './lightbox.js?v=724087b96f';
+import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=d5322d3f13';
+import { openLightbox } from './lightbox.js?v=8e783f8351';
 import { observeReveals } from './motion.js?v=af1c740e84';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -40,7 +40,7 @@ function render(p, listed) {
   const rest = p.images.map((src, k) => ({ src, k })).filter(x => x.k !== heroAt);
 
   // Every photo opens the full-screen viewer at that photo.
-  const openAt = (k, from) => openLightbox(p.images, k, { title: p.title, returnFocus: from });
+  const openAt = (k, from) => openLightbox(p.images, k, { title: p.title, notes: p.frames?.map(f => f.note), returnFocus: from });
   const isVideo = src => /\.(mp4|webm|mov)(\?|$)/i.test(src);
   const media = (src, alt, lazy) => isVideo(src)
     ? el('video', { src, muted: true, loop: true, autoplay: true, playsInline: true, preload: 'metadata' })
@@ -57,7 +57,9 @@ function render(p, listed) {
   const meta = el('dl', { className: 'pv-meta' },
     ...facts(p).flatMap((f, k) => [el('dt', { textContent: k ? 'Size' : 'Type' }), el('dd', { textContent: f })]),
     ...(p.press.length ? [el('dt', { textContent: 'Featured' }), ...p.press.map(x => el('dd', { textContent: x }))] : []));
-  const story = el('section', { className: 'pv-story' + (p.placeholder ? ' is-placeholder' : '') }, meta,
+  // Nothing to add beyond the cover (no write-up, size or press): go straight to the photos.
+  const hasStory = p.body.length || p.press.length || p.size;
+  const story = !hasStory ? null : el('section', { className: 'pv-story' + (p.placeholder ? ' is-placeholder' : '') }, meta,
     el('div', { className: 'pv-body' }, ...p.body.map(t => el('p', { textContent: t }))));
 
   // Gallery rhythm: one wide image, then a pair, repeating. Projects with
@@ -67,12 +69,13 @@ function render(p, listed) {
   if (hero) aim(head.firstChild, heroAt);
   const gallery = el('section', { className: 'pv-gallery' + (p.frames ? ' is-framed' : '') },
     ...rest.map(({ src, k }, n) => el('figure', { className: p.frames ? frame(k).shape : n % 3 === 0 ? 'wide' : '' },
-      el('button', { className: 'pv-media', type: 'button', ariaLabel: `Open photo ${k + 1} of ${p.images.length}`, onclick: e => openAt(k, e.currentTarget) },
-        aim(media(src, `${p.title} — view ${k + 1}`, true), k)))));
+      el('button', { className: 'pv-media', type: 'button', ariaLabel: `Open photo ${k + 1} of ${p.images.length}${frame(k).note ? `, ${frame(k).note.toLowerCase()}` : ''}`, onclick: e => openAt(k, e.currentTarget) },
+        aim(media(src, `${p.title} — view ${k + 1}`, true), k),
+        frame(k).note ? el('span', { className: 'pv-note', textContent: frame(k).note }) : null))));
   gallery.querySelectorAll('.pv-media').forEach(b => { b.dataset.reveal = 'media'; b.dataset.stagger = ''; b.dataset.cursor = 'Open'; });
   head.querySelector('h1').dataset.reveal = 'lines';
   head.querySelectorAll('.pv-kind, .pv-tagline, .pv-hero-open').forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${.15 + i * .12}s`); });
-  [meta, story.querySelector('.pv-body')].forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${i * .12}s`); });
+  if (story) [meta, story.querySelector('.pv-body')].forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${i * .12}s`); });
 
   const foot = el('footer', { className: 'pv-next' },
     el('a', { className: 'pv-all text-link', href: './work.html', textContent: 'All projects' }),
@@ -83,7 +86,7 @@ function render(p, listed) {
   foot.dataset.reveal = '';
   // The cover photo itself opens the viewer too (anywhere but its button).
   if (hero) head.addEventListener('click', e => { if (!e.target.closest('button, a')) openAt(heroAt, head.querySelector('.pv-hero-open')); });
-  scroller.replaceChildren(head, story, gallery, foot);
+  scroller.replaceChildren(...[head, story, gallery, foot].filter(Boolean));
   document.fonts.ready.then(() => observeReveals(scroller, scroller));
 }
 

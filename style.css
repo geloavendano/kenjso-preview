@@ -316,6 +316,9 @@ html.pv-open, html.pv-open body { overflow: hidden; }
 .pv-gallery.is-framed figure.third { grid-column: span 2; aspect-ratio: 3 / 5; }
 .pv-media { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .pv-media img, .pv-media video { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-out); }
+.pv-media { position: relative; }
+.pv-note { position: absolute; inset: auto 0 0; padding: 60px 22px 18px; text-align: left; font-family: var(--serif); font-size: 21px; color: #fff6e8; background: linear-gradient(0deg, rgba(16, 18, 10, .8), transparent); pointer-events: none; }
+.pv-hero + .pv-gallery { padding-top: clamp(12px, 1.6vw, 26px); }   /* no write-up: the photos follow the cover at gallery spacing */
 .pv-media:hover img, .pv-media:hover video { transform: scale(1.025); }
 .pv-next { display: flex; justify-content: space-between; align-items: end; gap: 30px; padding: clamp(70px, 8vw, 120px) var(--gutter); margin-top: clamp(40px, 5vw, 80px); }
 .pv-next-link { text-align: right; }

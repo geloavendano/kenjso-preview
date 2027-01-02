@@ -1,7 +1,7 @@
 // Portfolio page: every listed project, in the client's order.
-import { loadProjects } from './projects.js?v=cb73ec66dd';
-import { projectCard, bindFilters } from './grid.js?v=9bc124a1e5';
-import { initProjectView } from './project-view.js?v=a98253febf';
+import { loadProjects } from './projects.js?v=d5322d3f13';
+import { projectCard, bindFilters } from './grid.js?v=338f8cf047';
+import { initProjectView } from './project-view.js?v=a1087128d7';
 import { initNav } from './nav.js?v=b1556581c0';
 import { initMotion, observeBuild } from './motion.js?v=af1c740e84';
 

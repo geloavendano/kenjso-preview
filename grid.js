@@ -1,5 +1,5 @@
 // Project tiles + animated filtering, shared by the home page and the portfolio.
-import { projectHash, label, facts } from './projects.js?v=cb73ec66dd';
+import { projectHash, label, facts } from './projects.js?v=d5322d3f13';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 const EASE = 'cubic-bezier(.2,.7,.2,1)';
