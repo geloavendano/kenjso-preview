@@ -308,6 +308,12 @@ html.pv-open, html.pv-open body { overflow: hidden; }
 /* Fixed frames: the layout is settled before any photo loads, and mixed phone shots sit in one rhythm. */
 .pv-gallery figure { margin: 0; overflow: hidden; border-radius: 2px; background: var(--olive-800); aspect-ratio: 1 / 1.08; }
 .pv-gallery figure.wide { grid-column: span 2; aspect-ratio: 16 / 9.4; }
+/* Framed galleries: rows follow the photos' own shapes, so tall phone shots keep most of their height. */
+.pv-gallery.is-framed { grid-template-columns: repeat(6, 1fr); }
+.pv-gallery.is-framed figure.wide { grid-column: span 6; aspect-ratio: 2 / 1; }
+.pv-gallery.is-framed figure.pair { grid-column: span 3; aspect-ratio: 3 / 2; }
+.pv-gallery.is-framed figure.half { grid-column: span 3; aspect-ratio: 4 / 5; }
+.pv-gallery.is-framed figure.third { grid-column: span 2; aspect-ratio: 3 / 5; }
 .pv-media { display: block; width: 100%; height: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .pv-media img, .pv-media video { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease-out); }
 .pv-media:hover img, .pv-media:hover video { transform: scale(1.025); }
@@ -437,6 +443,10 @@ html.js .about-portrait[data-reveal].is-in { transform: none; }
   .pv-gallery { grid-template-columns: 1fr; padding: 0 0 10px; }
   .pv-gallery figure.wide { grid-column: auto; aspect-ratio: 4 / 3; }
   .pv-gallery figure { aspect-ratio: 4 / 4.6; }
+  .pv-gallery.is-framed { grid-template-columns: 1fr; }
+  .pv-gallery.is-framed figure:is(.wide, .pair, .half, .third) { grid-column: auto; }
+  .pv-gallery.is-framed figure:is(.wide, .pair) { aspect-ratio: 3 / 2; }
+  .pv-gallery.is-framed figure:is(.half, .third) { aspect-ratio: 4 / 5; }
   .pv-next { flex-direction: column-reverse; align-items: start; }
   .pv-next-link { text-align: left; }
   .lb-bar { padding: 14px 5%; gap: 12px; }

@@ -1,11 +1,12 @@
 // Full-screen project view. Not a separate page: it opens over whichever page
 // you are on, driven by the URL hash (#project/<slug>), so every project has a
 // shareable link, the back button closes it, and links between projects work.
-import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=347cdf8115';
+import { loadProjects, projectHash, slugFromHash, label, facts } from './projects.js?v=cb73ec66dd';
 import { openLightbox } from './lightbox.js?v=724087b96f';
 import { observeReveals } from './motion.js?v=af1c740e84';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const phone = matchMedia('(max-width: 700px) and (orientation: portrait)');
 let view, scroller, lastFocus = null, current = null;
 
 function el(tag, attrs = {}, ...kids) {
@@ -32,7 +33,11 @@ function build() {
 function render(p, listed) {
   const i = listed.findIndex(x => x.slug === p.slug);
   const next = listed[(i + 1) % listed.length];
-  const [hero, ...rest] = p.images;
+  // A landscape cover is cut to a sliver on an upright phone, so a project can
+  // name a portrait photo (`heroTall`) to lead there instead.
+  const heroAt = p.heroTall && phone.matches ? p.heroTall : 0;
+  const hero = p.images[heroAt];
+  const rest = p.images.map((src, k) => ({ src, k })).filter(x => x.k !== heroAt);
 
   // Every photo opens the full-screen viewer at that photo.
   const openAt = (k, from) => openLightbox(p.images, k, { title: p.title, returnFocus: from });
@@ -43,7 +48,7 @@ function render(p, listed) {
 
   const head = el('header', { className: 'pv-hero' + (hero ? '' : ' is-placeholder') },
     hero ? media(hero, `${p.title} — main view`, false) : null,
-    hero ? el('button', { className: 'pv-hero-open', type: 'button', textContent: `View all ${p.images.length} photos`, onclick: e => openAt(0, e.currentTarget) }) : null,
+    hero ? el('button', { className: 'pv-hero-open', type: 'button', textContent: `View all ${p.images.length} photos`, onclick: e => openAt(heroAt, e.currentTarget) }) : null,
     el('div', { className: 'pv-hero-copy' },
       el('p', { className: 'pv-kind', textContent: label(p) }),
       el('h1', { id: 'pv-title', textContent: p.title }),
@@ -55,11 +60,15 @@ function render(p, listed) {
   const story = el('section', { className: 'pv-story' + (p.placeholder ? ' is-placeholder' : '') }, meta,
     el('div', { className: 'pv-body' }, ...p.body.map(t => el('p', { textContent: t }))));
 
-  // Gallery rhythm: one wide image, then a pair, repeating.
-  const gallery = el('section', { className: 'pv-gallery' },
-    ...rest.map((src, k) => el('figure', { className: k % 3 === 0 ? 'wide' : '' },
-      el('button', { className: 'pv-media', type: 'button', ariaLabel: `Open photo ${k + 2} of ${p.images.length}`, onclick: e => openAt(k + 1, e.currentTarget) },
-        media(src, `${p.title} — view ${k + 2}`, true)))));
+  // Gallery rhythm: one wide image, then a pair, repeating. Projects with
+  // `frames` say how each photo sits instead (see prepare_project_media.py).
+  const frame = k => p.frames?.[k] ?? {};
+  const aim = (node, k) => { if (frame(k).focus) node.style.objectPosition = `50% ${frame(k).focus}%`; return node; };
+  if (hero) aim(head.firstChild, heroAt);
+  const gallery = el('section', { className: 'pv-gallery' + (p.frames ? ' is-framed' : '') },
+    ...rest.map(({ src, k }, n) => el('figure', { className: p.frames ? frame(k).shape : n % 3 === 0 ? 'wide' : '' },
+      el('button', { className: 'pv-media', type: 'button', ariaLabel: `Open photo ${k + 1} of ${p.images.length}`, onclick: e => openAt(k, e.currentTarget) },
+        aim(media(src, `${p.title} — view ${k + 1}`, true), k)))));
   gallery.querySelectorAll('.pv-media').forEach(b => { b.dataset.reveal = 'media'; b.dataset.stagger = ''; b.dataset.cursor = 'Open'; });
   head.querySelector('h1').dataset.reveal = 'lines';
   head.querySelectorAll('.pv-kind, .pv-tagline, .pv-hero-open').forEach((n, i) => { n.dataset.reveal = ''; n.style.setProperty('--d', `${.15 + i * .12}s`); });
@@ -73,7 +82,7 @@ function render(p, listed) {
 
   foot.dataset.reveal = '';
   // The cover photo itself opens the viewer too (anywhere but its button).
-  if (hero) head.addEventListener('click', e => { if (!e.target.closest('button, a')) openAt(0, head.querySelector('.pv-hero-open')); });
+  if (hero) head.addEventListener('click', e => { if (!e.target.closest('button, a')) openAt(heroAt, head.querySelector('.pv-hero-open')); });
   scroller.replaceChildren(head, story, gallery, foot);
   document.fonts.ready.then(() => observeReveals(scroller, scroller));
 }

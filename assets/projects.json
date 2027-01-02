@@ -404,12 +404,45 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/amore-portofino/cover.webp",
+   "images": [
+    "./assets/projects/amore-portofino/01-living.webp",
+    "./assets/projects/amore-portofino/02-living.webp",
+    "./assets/projects/amore-portofino/03-living.webp",
+    "./assets/projects/amore-portofino/07-tv-room.webp",
+    "./assets/projects/amore-portofino/04-dining.webp",
+    "./assets/projects/amore-portofino/05-dining.webp",
+    "./assets/projects/amore-portofino/06-dining.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide",
+     "focus": 56
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "wide",
+     "focus": 66
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    }
+   ],
    "featured": false,
    "listed": true
   },
@@ -458,12 +491,116 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/teoville-west/cover.webp",
+   "images": [
+    "./assets/projects/teoville-west/01-living.webp",
+    "./assets/projects/teoville-west/05-exterior.webp",
+    "./assets/projects/teoville-west/06-pool.webp",
+    "./assets/projects/teoville-west/07-entry.webp",
+    "./assets/projects/teoville-west/08-entry.webp",
+    "./assets/projects/teoville-west/02-living.webp",
+    "./assets/projects/teoville-west/03-living.webp",
+    "./assets/projects/teoville-west/04-living.webp",
+    "./assets/projects/teoville-west/09-dining.webp",
+    "./assets/projects/teoville-west/10-dining.webp",
+    "./assets/projects/teoville-west/11-dining.webp",
+    "./assets/projects/teoville-west/12-kitchen.webp",
+    "./assets/projects/teoville-west/13-kitchen.webp",
+    "./assets/projects/teoville-west/14-stairs.webp",
+    "./assets/projects/teoville-west/15-stairs.webp",
+    "./assets/projects/teoville-west/16-upper-hall.webp",
+    "./assets/projects/teoville-west/17-upper-hall.webp",
+    "./assets/projects/teoville-west/18-upper-hall.webp",
+    "./assets/projects/teoville-west/19-study.webp",
+    "./assets/projects/teoville-west/20-twin-bedroom.webp",
+    "./assets/projects/teoville-west/21-bedroom.webp",
+    "./assets/projects/teoville-west/22-bedroom.webp",
+    "./assets/projects/teoville-west/23-walk-in.webp",
+    "./assets/projects/teoville-west/24-bathroom.webp",
+    "./assets/projects/teoville-west/25-bathroom.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide",
+     "focus": 60
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    }
+   ],
    "featured": false,
    "listed": true
   },
@@ -474,12 +611,64 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/8e-east-gallery-place/cover.webp",
+   "images": [
+    "./assets/projects/8e-east-gallery-place/07-main-bedroom.webp",
+    "./assets/projects/8e-east-gallery-place/01-living.webp",
+    "./assets/projects/8e-east-gallery-place/02-living.webp",
+    "./assets/projects/8e-east-gallery-place/03-living.webp",
+    "./assets/projects/8e-east-gallery-place/04-dining.webp",
+    "./assets/projects/8e-east-gallery-place/05-kitchen.webp",
+    "./assets/projects/8e-east-gallery-place/06-entry.webp",
+    "./assets/projects/8e-east-gallery-place/08-main-bedroom.webp",
+    "./assets/projects/8e-east-gallery-place/09-main-bedroom.webp",
+    "./assets/projects/8e-east-gallery-place/10-walk-in.webp",
+    "./assets/projects/8e-east-gallery-place/11-second-bedroom.webp",
+    "./assets/projects/8e-east-gallery-place/12-second-bedroom.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    }
+   ],
+   "heroTall": 1,
    "featured": false,
    "listed": true
   },
@@ -490,12 +679,69 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "The living, dining, kitchen, furnished bedroom and exterior views are renders from the design model.",
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/townhouse-a/cover.webp",
+   "images": [
+    "./assets/projects/townhouse-a/01-stairs.webp",
+    "./assets/projects/townhouse-a/02-stairs.webp",
+    "./assets/projects/townhouse-a/03-upper-hall.webp",
+    "./assets/projects/townhouse-a/04-walk-in.webp",
+    "./assets/projects/townhouse-a/05-walk-in.webp",
+    "./assets/projects/townhouse-a/06-bedroom-built-ins.webp",
+    "./assets/projects/townhouse-a/07-desk-nook.webp",
+    "./assets/projects/townhouse-a/08-render-living.webp",
+    "./assets/projects/townhouse-a/09-render-living.webp",
+    "./assets/projects/townhouse-a/10-render-dining.webp",
+    "./assets/projects/townhouse-a/11-render-kitchen.webp",
+    "./assets/projects/townhouse-a/12-render-bedroom.webp",
+    "./assets/projects/townhouse-a/13-render-exterior.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide",
+     "focus": 48
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    }
+   ],
    "featured": false,
    "listed": true
   },
@@ -506,12 +752,64 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/32mn-one-uptown-residence/cover.webp",
+   "images": [
+    "./assets/projects/32mn-one-uptown-residence/01-blue-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/02-blue-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/03-blue-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/04-blue-dining.webp",
+    "./assets/projects/32mn-one-uptown-residence/05-blue-kitchen.webp",
+    "./assets/projects/32mn-one-uptown-residence/06-blue-bedroom.webp",
+    "./assets/projects/32mn-one-uptown-residence/07-green-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/08-green-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/09-green-living.webp",
+    "./assets/projects/32mn-one-uptown-residence/10-green-dining.webp",
+    "./assets/projects/32mn-one-uptown-residence/12-green-bedside.webp",
+    "./assets/projects/32mn-one-uptown-residence/11-green-sliding-doors.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "pair"
+    },
+    {
+     "shape": "pair"
+    },
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "wide"
+    }
+   ],
+   "heroTall": 2,
    "featured": false,
    "listed": true
   },
@@ -522,12 +820,40 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/alabang-west-clubhouse/cover.webp",
+   "images": [
+    "./assets/projects/alabang-west-clubhouse/01-lobby.webp",
+    "./assets/projects/alabang-west-clubhouse/02-entrance.webp",
+    "./assets/projects/alabang-west-clubhouse/03-exterior.webp",
+    "./assets/projects/alabang-west-clubhouse/04-lounge.webp",
+    "./assets/projects/alabang-west-clubhouse/05-lounge-dining.webp",
+    "./assets/projects/alabang-west-clubhouse/06-dining.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide",
+     "focus": 50
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    }
+   ],
    "featured": false,
    "listed": true
   },
@@ -538,12 +864,84 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/10b-las-vegas/cover.webp",
+   "images": [
+    "./assets/projects/10b-las-vegas/01-living-dining.webp",
+    "./assets/projects/10b-las-vegas/02-living-dining.webp",
+    "./assets/projects/10b-las-vegas/03-dining.webp",
+    "./assets/projects/10b-las-vegas/04-kitchen.webp",
+    "./assets/projects/10b-las-vegas/05-kitchen.webp",
+    "./assets/projects/10b-las-vegas/06-kitchen.webp",
+    "./assets/projects/10b-las-vegas/07-entry.webp",
+    "./assets/projects/10b-las-vegas/08-entry-stairs.webp",
+    "./assets/projects/10b-las-vegas/09-stairs.webp",
+    "./assets/projects/10b-las-vegas/10-stairs.webp",
+    "./assets/projects/10b-las-vegas/11-stairs.webp",
+    "./assets/projects/10b-las-vegas/12-upper-hall.webp",
+    "./assets/projects/10b-las-vegas/13-bedroom.webp",
+    "./assets/projects/10b-las-vegas/14-bedroom.webp",
+    "./assets/projects/10b-las-vegas/15-wardrobe.webp",
+    "./assets/projects/10b-las-vegas/16-bathroom.webp",
+    "./assets/projects/10b-las-vegas/17-bathroom.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "wide"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    },
+    {
+     "shape": "third"
+    }
+   ],
+   "heroTall": 2,
    "featured": false,
    "listed": true
   },
@@ -554,12 +952,28 @@
    "size": null,
    "tagline": null,
    "body": [
-    "Photos and write-up to follow."
+    "Write-up to follow."
    ],
    "press": [],
    "placeholder": true,
-   "cover": null,
-   "images": [],
+   "cover": "./assets/projects/bellevue/cover.webp",
+   "images": [
+    "./assets/projects/bellevue/01-bathroom-vanity.webp",
+    "./assets/projects/bellevue/02-bathroom.webp",
+    "./assets/projects/bellevue/03-bathroom-shower.webp"
+   ],
+   "frames": [
+    {
+     "shape": "wide",
+     "focus": 62
+    },
+    {
+     "shape": "half"
+    },
+    {
+     "shape": "half"
+    }
+   ],
    "featured": false,
    "listed": true
   },

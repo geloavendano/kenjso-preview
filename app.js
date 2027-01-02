@@ -1,7 +1,7 @@
 // Home page.
-import { loadProjects } from './projects.js?v=347cdf8115';
-import { projectCard, bindFilters } from './grid.js?v=ecbe081f9b';
-import { initProjectView } from './project-view.js?v=2e5e957521';
+import { loadProjects } from './projects.js?v=cb73ec66dd';
+import { projectCard, bindFilters } from './grid.js?v=9bc124a1e5';
+import { initProjectView } from './project-view.js?v=a98253febf';
 import { initNav } from './nav.js?v=b1556581c0';
 import { initSketches } from './sketches.js?v=eaee220d31';
 import { initMotion, observeBuild } from './motion.js?v=af1c740e84';
